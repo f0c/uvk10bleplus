@@ -12,7 +12,7 @@ is not published here.
 
 Questions and problem reports: open an
 [issue](https://github.com/f0c/uvk10bleplus/issues). Please add the log from
-**Settings → Diagnostics → Connection Diagnostics → Export Log** and your iOS
+**Settings → Diagnostics → Export Log** and your iOS
 version.
 
 The app is independent and not affiliated with the radio's manufacturer.
