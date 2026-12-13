@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLE Asst Plus for UV-K10 Pro — User guide</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+      --box: #f2f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --border: #38383a;
+        --box: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 26px 0 10px; }
+    p, li { font-size: 15px; }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .note {
+      background: var(--box);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 18px; font-size: 14px; }
+    .site-nav a.here { font-weight: 600; color: var(--text); }
+    .hero { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
+    .hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 6px rgba(0,0,0,0.15); }
+    .shots { display: flex; gap: 12px; overflow-x: auto; margin: 18px 0 6px; }
+    .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--border); }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-bar" aria-label="Language switcher">
+      <button class="lang-btn" data-target="en">English</button>
+      <button class="lang-btn" data-target="zh-Hans">简体中文</button>
+    </nav>
+    <nav class="site-nav"><a href="index.html">Home / 首页</a><a href="guide.html" class="here">Guide / 使用说明</a><a href="support.html">Support / 支持</a><a href="privacy.html">Privacy / 隐私</a></nav>
+    <main class="card">
+      <article data-lang="en">
+<h1>User guide</h1>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; version 1.0</div>
+<h2>1. Connect the radio</h2>
+<ol>
+<li>On the radio, turn Bluetooth on in the <strong>GNSS/BLE</strong> menu.</li>
+<li>In the app, tap the Bluetooth button and choose <code>UV-K10Pro-…</code>. The app reconnects by itself next time.</li>
+<li>Only one phone or computer can be connected to the radio at a time.</li>
+<li>Before you change anything, back up the factory calibration: <strong>Settings &rarr; Factory calibration &rarr; Back up</strong>.</li>
+</ol>
+<h2>2. Radio tab</h2>
+<p>Shows the frequency of VFO A and B, dual watch, signal strength and battery. <strong>Sync Time &amp; GPS</strong> sets the radio's clock and position from the phone.</p>
+<h3>Receive audio</h3>
+<ol>
+<li>On the Radio tab, open <strong>Monitor, Recordings &amp; SSTV</strong> and turn on receive audio. The radio's audio plays on the phone, also with the app in the background or the screen locked.</li>
+<li><strong>Record every signal</strong> saves each reception as a recording. Recordings are listed on the same page: play, share, delete, or decode SSTV from a recording.</li>
+<li><strong>Decode SSTV images</strong> shows the picture live as it comes in. Finished pictures are kept in the picture list.</li>
+<li>If the sound breaks up, turn on <strong>Bluetooth module boost</strong> at the bottom of the page. When audio next starts the Bluetooth link drops for a few seconds, then reconnects faster. Nothing is stored in the radio; switching it off undoes it.</li>
+</ol>
+<div class="note">Receive audio needs radio firmware that supports it. If the radio does not answer, the app tells you and links to the firmware guide.</div>
+<h2>3. Satellites tab</h2>
+<ul>
+<li>The list shows upcoming passes of active amateur satellites at your position. Tap a pass for the sky view: the track, time to rise and set, elevation and Doppler.</li>
+<li>The camera button switches to the AR view, which draws the satellite over the camera image to help you point the antenna.</li>
+<li>Pass quality takes the hills around you into account. <strong>Find a Spot</strong> adds buildings and lets you try another place on the map.</li>
+<li>During a pass the app tunes the radio for Doppler continuously. With <strong>Receive and record the pass</strong> on, the app opens the squelch and records the whole pass hands-free (keep the app running in the background, don't swipe it away); <strong>Receive SSTV during the pass</strong> decodes pictures at the same time.</li>
+</ul>
+<h2>4. Map tab (APRS)</h2>
+<ul>
+<li>Stations from APRS-IS and from your radio are shown together, with track history and an age filter.</li>
+<li>The monitor and message list show the APRS frames your radio decodes.</li>
+<li>Optional RX iGate: frames the radio receives are forwarded to APRS-IS (needs your callsign in Settings; the passcode is calculated for you).</li>
+<li>The app does not transmit APRS; that is done on the radio.</li>
+</ul>
+<h2>5. Channels tab</h2>
+<ul>
+<li>Read the channels from the radio, edit them, and write them back.</li>
+<li>Import and export <code>.csv</code> or <code>.bin</code> files; exported files are in the Files app under <strong>On My iPhone &rarr; K10 BLE Plus</strong>.</li>
+</ul>
+<h2>6. Settings tab</h2>
+<ul>
+<li>All radio settings are read when the radio connects. Change them and tap <strong>Write Radio</strong>; they apply without a restart.</li>
+<li><strong>Factory calibration</strong>: back up, export and restore.</li>
+<li><strong>Diagnostics &rarr; Connection Diagnostics &rarr; Export Log</strong>: send this log along with a problem report.</li>
+<li>The app language can be changed here: English, 简体中文, 繁體中文, 日本語, Français, Español.</li>
+</ul>
+<p>Questions: see <a href="support.html" data-keep-lang>Support</a>.</p>
+      </article>
+      <article data-lang="zh-Hans">
+<h1>使用说明</h1>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 1.0 版</div>
+<h2>1. 连接电台</h2>
+<ol>
+<li>在电台菜单 <strong>GNSS/BLE</strong> 里打开蓝牙。</li>
+<li>在 app 里点蓝牙按钮，选择 <code>UV-K10Pro-…</code>。以后会自动重连。</li>
+<li>电台同一时间只能连一台手机或电脑。</li>
+<li>改任何东西之前，先备份出厂校准数据：<strong>设置 → 出厂校准数据 → 备份</strong>。</li>
+</ol>
+<h2>2. 电台页</h2>
+<p>显示 A/B 两路频率、双守、信号强度和电量。<strong>同步时间与定位</strong>用手机的时间和位置设置电台。</p>
+<h3>接收音频</h3>
+<ol>
+<li>在电台页点<strong>监听、录音和 SSTV</strong>，打开接收音频。电台的声音在手机上播放，app 切到后台或锁屏也能听。</li>
+<li><strong>有信号就录音</strong>：每次接收自动存成一段录音，列在同一页，可以播放、分享、删除，或从录音里解 SSTV。</li>
+<li><strong>解 SSTV 图</strong>：边收边显示图片，收完的图片保存在图片列表里。</li>
+<li>如果声音断断续续，打开页面底部的<strong>蓝牙模块加速</strong>。下次开始接收音频时蓝牙会断开几秒，重连后更快。电台里不保存任何东西，关机就恢复原样。</li>
+</ol>
+<div class="note">接收音频需要电台固件支持。电台不回应时 app 会提示，并给出固件说明的链接。</div>
+<h2>3. 卫星页</h2>
+<ul>
+<li>列表显示你所在位置接下来能看到的在轨业余卫星过境。点一次过境看天空图：轨迹、升起和落下的时间、仰角和多普勒。</li>
+<li>摄像头按钮切换到 AR 视角，在摄像头画面上标出卫星位置，方便对准天线。</li>
+<li>过境质量会扣掉周围山的遮挡；点<strong>选址</strong>可以算上楼的遮挡，或在地图上换个地方试。</li>
+<li>过境时 app 持续给电台修正多普勒。打开<strong>过境时自动接收和录音</strong>，app 会打开静噪、整段自动录音（app 可以在后台，不要划掉）；打开<strong>过境时自动接收 SSTV</strong> 还会同时解图。</li>
+</ul>
+<h2>4. 地图页（APRS）</h2>
+<ul>
+<li>APRS-IS 和电台收到的台站显示在同一张地图上，有轨迹和时间筛选。</li>
+<li>监听和消息列表显示电台解出的 APRS 帧。</li>
+<li>可选 RX iGate：把电台收到的帧转发到 APRS-IS（需要在设置里填呼号，Passcode 自动计算）。</li>
+<li>app 不发射 APRS，发射由电台完成。</li>
+</ul>
+<h2>5. 频道页</h2>
+<ul>
+<li>从电台读频道、编辑、写回电台。</li>
+<li>导入导出 <code>.csv</code> 或 <code>.bin</code> 文件；导出的文件在「文件」App 的<strong>我的 iPhone → K10 BLE Plus</strong>。</li>
+</ul>
+<h2>6. 设置页</h2>
+<ul>
+<li>连上电台时读取全部电台设置。修改后点<strong>写入电台</strong>，不用重启就生效。</li>
+<li><strong>出厂校准数据</strong>：备份、导出、恢复。</li>
+<li><strong>诊断 → 连接诊断日志 → 导出日志</strong>：反馈问题时附上这个日志。</li>
+<li>可以在这里切换 app 语言：English、简体中文、繁體中文、日本語、Français、Español。</li>
+</ul>
+<p>有问题请看<a href="support.html" data-keep-lang>技术支持</a>。</p>
+      </article>
+      <div class="footer">
+        <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
+        <span>Independent app, not affiliated with the radio's manufacturer.</span>
+      </div>
+    </main>
+  </div>
+  <script>
+    (function () {
+      const supported = ["en", "zh-Hans"];
+      const titles = {
+        "en": "BLE Asst Plus for UV-K10 Pro — User guide",
+        "zh-Hans": "BLE Asst Plus for UV-K10 Pro — 使用说明"
+      };
+      function detectLang() {
+        const q = new URLSearchParams(window.location.search).get("lang");
+        if (q && supported.includes(q)) return q;
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh")) return "zh-Hans";
+        return "en";
+      }
+      function setLang(lang) {
+        if (!supported.includes(lang)) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelectorAll("[data-lang]").forEach(el => el.classList.toggle("active", el.getAttribute("data-lang") === lang));
+        document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.getAttribute("data-target") === lang));
+        document.querySelectorAll(".site-nav a, a[data-keep-lang]").forEach(a => {
+          a.href = a.getAttribute("href").split("?")[0] + "?lang=" + encodeURIComponent(lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(btn => btn.addEventListener("click", () => {
+        const lang = btn.getAttribute("data-target");
+        setLang(lang);
+        history.replaceState(null, "", "?lang=" + encodeURIComponent(lang));
+      }));
+      setLang(detectLang());
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLE Asst Plus for UV-K10 Pro — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --border: #38383a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 26px 0 10px; }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 18px; font-size: 14px; }
+    .site-nav a.here { font-weight: 600; color: var(--text); }
+    .hero { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
+    .hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 6px rgba(0,0,0,0.15); }
+    .shots { display: flex; gap: 12px; overflow-x: auto; margin: 18px 0 6px; }
+    .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--border); }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-bar" aria-label="Language switcher">
+      <button class="lang-btn" data-target="en">English</button>
+      <button class="lang-btn" data-target="zh-Hans">简体中文</button>
+      <button class="lang-btn" data-target="zh-Hant">繁體中文</button>
+      <button class="lang-btn" data-target="ja">日本語</button>
+      <button class="lang-btn" data-target="fr">Français</button>
+      <button class="lang-btn" data-target="es">Español</button>
+    </nav>
+    <nav class="site-nav"><a href="index.html">Home / 首页</a><a href="guide.html">Guide / 使用说明</a><a href="support.html">Support / 支持</a><a href="privacy.html" class="here">Privacy / 隐私</a></nav>
+
+    <main class="card">
+      <!-- ENGLISH -->
+      <article data-lang="en">
+        <h1>Privacy Policy</h1>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Effective date: December 11, 2026</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> is an iOS companion app for the UV-K10 Pro handheld amateur radio, connected over Bluetooth Low Energy. It has no accounts, no advertising and no analytics or tracking SDKs. It is an independent app, not made by or affiliated with the radio's manufacturer.</p>
+<h2>1. What the app uses and why</h2>
+<ul>
+<li><strong>Bluetooth:</strong> to find and connect to your radio, read and write its channels and settings, back up its calibration data, receive the APRS frames it decodes and its receive audio. With your permission the link stays open in the background (<code>bluetooth-central</code>) so reception continues when the app is not in front.</li>
+<li><strong>Background audio:</strong> lets you keep listening to the radio's receive audio through the phone speaker or headphones when the app is in the background.</li>
+<li><strong>Location (while using the app):</strong> to show your position on the APRS map, send the phone's position to the radio, request nearby stations from APRS-IS, and compute satellite passes and Doppler shift.</li>
+<li><strong>Camera and motion sensors:</strong> only for the satellite AR view, which draws the satellite's position over the live camera image. Nothing is recorded or stored.</li>
+<li><strong>Photo library (add only):</strong> to save received SSTV pictures when you choose to.</li>
+<li><strong>Network:</strong> to connect to public APRS-IS servers, download public satellite orbit data and status, and load map tiles.</li>
+</ul>
+<h2>2. Storage</h2>
+<p>Channels, settings, calibration backups, recordings, pictures, APRS caches and logs stay on your iPhone. We run no server that collects your data. Deleting the app removes them.</p>
+<h2>3. Sharing</h2>
+<p>We do not sell or share personal data. When you enable the APRS-IS gateway, the APRS frames your radio receives are forwarded to the public APRS-IS network as part of normal amateur radio operation; requests to APRS-IS include the map area you are looking at.</p>
+<h2>4. Children</h2>
+<p>The app does not knowingly collect personal information from children under 13 (or the age of digital consent where you live).</p>
+<h2>5. Changes and contact</h2>
+<p>Updates to this policy are posted on this page. For questions, see the <a href="support.html?lang=en">support page</a>.</p>
+      </article>
+
+      <!-- SIMPLIFIED CHINESE -->
+      <article data-lang="zh-Hans">
+        <h1>隐私政策</h1>
+        <div class="meta">应用：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 11 日</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> 是 UV-K10 Pro 业余无线电手台的 iOS 配套应用，通过低功耗蓝牙连接电台。不需要注册，没有广告，不含任何统计或追踪 SDK。本应用是独立开发的，与电台厂商没有关联。</p>
+<h2>1. 用到哪些权限、做什么用</h2>
+<ul>
+<li><strong>蓝牙：</strong>查找并连接电台，读写频道和设置，备份校准数据，接收电台解出的 APRS 帧和接收音频。经你允许后，应用在后台时蓝牙连接保持（<code>bluetooth-central</code>），接收不中断。</li>
+<li><strong>后台音频：</strong>应用切到后台时，仍可用手机扬声器或耳机继续收听电台的接收音频。</li>
+<li><strong>位置（使用期间）：</strong>在 APRS 地图上显示你的位置、把手机位置发给电台、向 APRS-IS 请求附近台站，以及计算卫星过境和多普勒频移。</li>
+<li><strong>相机和运动传感器：</strong>只用于卫星 AR 视角，在摄像头画面上标出卫星位置，不录像、不保存。</li>
+<li><strong>相册（仅添加）：</strong>在你选择时保存收到的 SSTV 图片。</li>
+<li><strong>网络：</strong>连接公开的 APRS-IS 服务器，下载公开的卫星轨道数据和状态，加载地图。</li>
+</ul>
+<h2>2. 数据保存</h2>
+<p>频道、设置、校准备份、录音、图片、APRS 缓存和日志都只保存在你的 iPhone 上。我们不运营任何收集你数据的服务器，删除应用即可全部清除。</p>
+<h2>3. 共享</h2>
+<p>我们不出售也不共享个人数据。开启 APRS-IS 网关后，电台收到的 APRS 帧会按业余无线电的惯例转发到公开的 APRS-IS 网络；向 APRS-IS 的请求中包含你正在查看的地图范围。</p>
+<h2>4. 未成年人</h2>
+<p>本应用不会有意收集 13 岁以下（或你所在地法定年龄以下）未成年人的个人信息。</p>
+<h2>5. 更新与联系</h2>
+<p>政策有变化会更新在本页。如有疑问，请访问<a href="support.html?lang=zh-Hans">技术支持页面</a>。</p>
+      </article>
+
+      <!-- TRADITIONAL CHINESE -->
+      <article data-lang="zh-Hant">
+        <h1>隱私權政策</h1>
+        <div class="meta">應用程式：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 11 日</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> 是 UV-K10 Pro 業餘無線電手持機的 iOS 配套應用程式，透過低功耗藍牙連接電台。無須註冊、沒有廣告，不含任何分析或追蹤 SDK。本應用程式為獨立開發，與電台廠商無關。</p>
+<h2>1. 使用哪些權限、用途為何</h2>
+<ul>
+<li><strong>藍牙：</strong>搜尋並連接電台，讀寫頻道與設定，備份校準資料，接收電台解出的 APRS 封包與接收音訊。經你允許後，應用程式在背景時藍牙連線保持（<code>bluetooth-central</code>），接收不中斷。</li>
+<li><strong>背景音訊：</strong>應用程式切到背景時，仍可用手機揚聲器或耳機繼續收聽電台的接收音訊。</li>
+<li><strong>位置（使用期間）：</strong>在 APRS 地圖顯示你的位置、將手機位置傳給電台、向 APRS-IS 請求附近台站，以及計算衛星過境與都卜勒頻移。</li>
+<li><strong>相機與動作感測器：</strong>僅用於衛星 AR 視角，在相機畫面上標出衛星位置，不錄影、不儲存。</li>
+<li><strong>相簿（僅新增）：</strong>在你選擇時儲存收到的 SSTV 圖片。</li>
+<li><strong>網路：</strong>連線公開的 APRS-IS 伺服器，下載公開的衛星軌道資料與狀態，載入地圖。</li>
+</ul>
+<h2>2. 資料儲存</h2>
+<p>頻道、設定、校準備份、錄音、圖片、APRS 快取與日誌皆只儲存在你的 iPhone。我們不營運任何收集資料的伺服器，刪除應用程式即可全部清除。</p>
+<h2>3. 共享</h2>
+<p>我們不出售也不共享個人資料。啟用 APRS-IS 閘道後，電台收到的 APRS 封包會依業餘無線電慣例轉送到公開的 APRS-IS 網路；向 APRS-IS 的請求包含你正在查看的地圖範圍。</p>
+<h2>4. 兒童</h2>
+<p>本應用程式不會刻意收集未滿 13 歲（或當地法定年齡）兒童的個人資料。</p>
+<h2>5. 更新與聯絡</h2>
+<p>政策變更會更新於本頁。如有疑問，請造訪<a href="support.html?lang=zh-Hant">技術支援頁面</a>。</p>
+      </article>
+
+      <!-- JAPANESE -->
+      <article data-lang="ja">
+        <h1>プライバシーポリシー</h1>
+        <div class="meta">アプリ：BLE Asst Plus for UV-K10 Pro &middot; 発効日：2026 年 12 月 11 日</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> は、UV-K10 Pro アマチュア無線ハンディ機と Bluetooth Low Energy で接続する iOS 用コンパニオンアプリです。アカウント登録、広告、分析・トラッキング SDK はありません。本アプリは独立して開発されたもので、無線機メーカーとは関係ありません。</p>
+<h2>1. 利用する機能と目的</h2>
+<ul>
+<li><strong>Bluetooth：</strong>無線機の検出と接続、チャンネルと設定の読み書き、校正データのバックアップ、無線機が解読した APRS フレームと受信音声の受け取りに使用します。許可された場合、バックグラウンドでも接続を維持します（<code>bluetooth-central</code>）。</li>
+<li><strong>バックグラウンドオーディオ：</strong>アプリがバックグラウンドにあっても、受信音声をスピーカーやイヤホンで聴き続けられます。</li>
+<li><strong>位置情報（使用中のみ）：</strong>APRS 地図での現在地表示、無線機への位置送信、APRS-IS からの周辺局取得、衛星のパスとドップラー補正の計算に使用します。</li>
+<li><strong>カメラとモーションセンサー：</strong>衛星 AR 表示でカメラ映像に衛星の位置を重ねるためだけに使用します。録画・保存はしません。</li>
+<li><strong>写真（追加のみ）：</strong>受信した SSTV 画像を保存するときに使用します。</li>
+<li><strong>ネットワーク：</strong>公開 APRS-IS サーバーへの接続、公開衛星軌道データと状態の取得、地図の読み込みに使用します。</li>
+</ul>
+<h2>2. 保存</h2>
+<p>チャンネル、設定、校正バックアップ、録音、画像、APRS キャッシュ、ログはすべて iPhone 内に保存されます。データを収集するサーバーは運用していません。アプリを削除するとすべて消去されます。</p>
+<h2>3. 第三者提供</h2>
+<p>個人データを販売・共有することはありません。APRS-IS ゲートウェイを有効にすると、無線機が受信した APRS フレームはアマチュア無線の慣行どおり公開の APRS-IS ネットワークへ転送されます。APRS-IS への要求には表示中の地図範囲が含まれます。</p>
+<h2>4. 子ども</h2>
+<p>13 歳未満（またはお住まいの地域の法定年齢未満）の子どもから意図的に個人情報を収集することはありません。</p>
+<h2>5. 改定とお問い合わせ</h2>
+<p>改定は本ページに掲載します。お問い合わせは<a href="support.html?lang=ja">サポートページ</a>へ。</p>
+      </article>
+
+      <!-- FRENCH -->
+      <article data-lang="fr">
+        <h1>Politique de confidentialité</h1>
+        <div class="meta">Application : BLE Asst Plus for UV-K10 Pro &middot; En vigueur le 11 décembre 2026</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> est une application iOS compagnon pour le portatif radioamateur UV-K10 Pro, reliée en Bluetooth Low Energy. Elle n’a ni compte, ni publicité, ni SDK d’analyse ou de suivi. C’est une application indépendante, sans lien avec le fabricant de la radio.</p>
+<h2>1. Ce que l’application utilise et pourquoi</h2>
+<ul>
+<li><strong>Bluetooth :</strong> trouver et connecter votre radio, lire et écrire ses canaux et réglages, sauvegarder son calibrage, recevoir les trames APRS qu’elle décode et son audio reçu. Avec votre accord, la liaison reste ouverte en arrière-plan (<code>bluetooth-central</code>).</li>
+<li><strong>Audio en arrière-plan :</strong> continuer à écouter l’audio reçu par le haut-parleur ou des écouteurs quand l’application est en arrière-plan.</li>
+<li><strong>Localisation (pendant l’utilisation) :</strong> afficher votre position sur la carte APRS, envoyer la position du téléphone à la radio, demander les stations proches à APRS-IS et calculer les passages de satellites et l’effet Doppler.</li>
+<li><strong>Caméra et capteurs de mouvement :</strong> uniquement pour la vue AR des satellites, qui dessine la position du satellite sur l’image de la caméra. Rien n’est enregistré.</li>
+<li><strong>Photos (ajout seulement) :</strong> enregistrer les images SSTV reçues quand vous le choisissez.</li>
+<li><strong>Réseau :</strong> se connecter aux serveurs publics APRS-IS, télécharger les données orbitales et l’état publics des satellites, charger les cartes.</li>
+</ul>
+<h2>2. Stockage</h2>
+<p>Canaux, réglages, sauvegardes de calibrage, enregistrements, images, caches APRS et journaux restent sur votre iPhone. Aucun serveur ne collecte vos données. Supprimer l’application les efface.</p>
+<h2>3. Partage</h2>
+<p>Nous ne vendons ni ne partageons de données personnelles. Si vous activez la passerelle APRS-IS, les trames APRS reçues par la radio sont transmises au réseau public APRS-IS, comme d’usage en radioamateur ; les requêtes à APRS-IS incluent la zone de carte affichée.</p>
+<h2>4. Enfants</h2>
+<p>L’application ne collecte pas sciemment de données personnelles d’enfants de moins de 13 ans (ou de l’âge légal applicable).</p>
+<h2>5. Modifications et contact</h2>
+<p>Les mises à jour sont publiées sur cette page. Pour toute question, consultez la <a href="support.html?lang=fr">page d’assistance</a>.</p>
+      </article>
+
+      <!-- SPANISH -->
+      <article data-lang="es">
+        <h1>Política de privacidad</h1>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Vigente desde el 11 de diciembre de 2026</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> es una app de iOS complementaria para el portátil de radioaficionado UV-K10 Pro, conectada por Bluetooth Low Energy. No tiene cuentas, publicidad ni SDK de análisis o seguimiento. Es una app independiente, sin relación con el fabricante de la radio.</p>
+<h2>1. Qué usa la app y para qué</h2>
+<ul>
+<li><strong>Bluetooth:</strong> encontrar y conectar tu radio, leer y escribir sus canales y ajustes, respaldar su calibración y recibir las tramas APRS que decodifica y su audio recibido. Con tu permiso, el enlace sigue activo en segundo plano (<code>bluetooth-central</code>).</li>
+<li><strong>Audio en segundo plano:</strong> seguir escuchando el audio recibido por el altavoz o los auriculares cuando la app está en segundo plano.</li>
+<li><strong>Ubicación (mientras se usa):</strong> mostrar tu posición en el mapa APRS, enviar la posición del teléfono a la radio, pedir estaciones cercanas a APRS-IS y calcular pasos de satélites y el efecto Doppler.</li>
+<li><strong>Cámara y sensores de movimiento:</strong> solo para la vista AR de satélites, que dibuja la posición del satélite sobre la imagen de la cámara. No se graba nada.</li>
+<li><strong>Fotos (solo añadir):</strong> guardar las imágenes SSTV recibidas cuando lo elijas.</li>
+<li><strong>Red:</strong> conectar con servidores públicos APRS-IS, descargar datos orbitales y estado públicos de satélites y cargar mapas.</li>
+</ul>
+<h2>2. Almacenamiento</h2>
+<p>Canales, ajustes, respaldos de calibración, grabaciones, imágenes, cachés APRS y registros se quedan en tu iPhone. No operamos ningún servidor que recopile tus datos. Al borrar la app se eliminan.</p>
+<h2>3. Compartir</h2>
+<p>No vendemos ni compartimos datos personales. Si activas la pasarela APRS-IS, las tramas APRS que recibe la radio se reenvían a la red pública APRS-IS, como es habitual en radioafición; las peticiones a APRS-IS incluyen la zona del mapa que estás viendo.</p>
+<h2>4. Menores</h2>
+<p>La app no recopila a sabiendas datos personales de menores de 13 años (o de la edad legal aplicable).</p>
+<h2>5. Cambios y contacto</h2>
+<p>Los cambios se publican en esta página. Para consultas, visita la <a href="support.html?lang=es">página de soporte</a>.</p>
+      </article>
+
+      <div class="footer">
+        <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
+        <a id="cross-link" href="support.html">Support / 技术支持</a>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es"];
+      const titles = {
+        "en": "BLE Asst Plus for UV-K10 Pro — Privacy Policy",
+        "zh-Hans": "BLE Asst Plus for UV-K10 Pro — 隐私政策",
+        "zh-Hant": "BLE Asst Plus for UV-K10 Pro — 隱私權政策",
+        "ja": "BLE Asst Plus for UV-K10 Pro — プライバシーポリシー",
+        "fr": "BLE Asst Plus for UV-K10 Pro — Politique de confidentialité",
+        "es": "BLE Asst Plus for UV-K10 Pro — Política de privacidad"
+      };
+      function detectLang() {
+        const params = new URLSearchParams(window.location.search);
+        const q = params.get("lang");
+        if (q && supported.includes(q)) return q;
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh-tw") || nav.startsWith("zh-hk") || nav.startsWith("zh-hant")) return "zh-Hant";
+        if (nav.startsWith("zh")) return "zh-Hans";
+        if (nav.startsWith("ja")) return "ja";
+        if (nav.startsWith("fr")) return "fr";
+        if (nav.startsWith("es")) return "es";
+        return "en";
+      }
+      function setLang(lang) {
+        if (!supported.includes(lang)) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelectorAll(".site-nav a").forEach(a => { a.href = a.getAttribute("href").split("?")[0] + "?lang=" + encodeURIComponent(lang); });
+        document.querySelectorAll("[data-lang]").forEach(el => {
+          el.classList.toggle("active", el.getAttribute("data-lang") === lang);
+        });
+        document.querySelectorAll(".lang-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-target") === lang);
+        });
+        const cross = document.getElementById("cross-link");
+        if (cross) cross.href = "support.html?lang=" + encodeURIComponent(lang);
+      }
+      document.querySelectorAll(".lang-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const lang = btn.getAttribute("data-target");
+          setLang(lang);
+          history.replaceState(null, "", "?lang=" + encodeURIComponent(lang));
+        });
+      });
+      setLang(detectLang());
+    })();
+  </script>
+</body>
+</html>

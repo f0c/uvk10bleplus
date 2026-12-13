@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLE Asst Plus for UV-K10 Pro</title>
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --accent: #0071e3;
+      --border: #d2d2d7;
+      --box: #f2f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1c1c1e;
+        --text: #f5f5f7;
+        --muted: #98989d;
+        --accent: #0a84ff;
+        --border: #38383a;
+        --box: #2c2c2e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .lang-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    h2 { font-size: 18px; margin: 26px 0 10px; }
+    p, li { font-size: 15px; }
+    ul, ol { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    .note {
+      background: var(--box);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    [data-lang] { display: none; }
+    [data-lang].active { display: block; }
+    .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 18px; font-size: 14px; }
+    .site-nav a.here { font-weight: 600; color: var(--text); }
+    .hero { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
+    .hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 6px rgba(0,0,0,0.15); }
+    .shots { display: flex; gap: 12px; overflow-x: auto; margin: 18px 0 6px; }
+    .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--border); }
+    h3 { font-size: 16px; margin: 18px 0 6px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="lang-bar" aria-label="Language switcher">
+      <button class="lang-btn" data-target="en">English</button>
+      <button class="lang-btn" data-target="zh-Hans">简体中文</button>
+    </nav>
+    <nav class="site-nav"><a href="index.html" class="here">Home / 首页</a><a href="guide.html">Guide / 使用说明</a><a href="support.html">Support / 支持</a><a href="privacy.html">Privacy / 隐私</a></nav>
+    <main class="card">
+      <article data-lang="en">
+<div class="hero"><img src="images/icon.png" alt="" /><div><h1>BLE Asst Plus for UV-K10 Pro</h1>
+<div class="meta">iPhone &middot; iOS 16.0 or later &middot; free</div></div></div>
+<p>A Bluetooth companion for the UV-K10 Pro handheld amateur radio. Hear the radio on your phone, record every reception, decode SSTV pictures live, follow APRS on the map and work amateur satellites with live Doppler tuning.</p>
+<div class="shots"><img src="images/shot1.png" alt="" loading="lazy" /><img src="images/shot2.png" alt="" loading="lazy" /><img src="images/shot3.png" alt="" loading="lazy" /><img src="images/shot4.png" alt="" loading="lazy" /><img src="images/shot5.png" alt="" loading="lazy" /></div>
+<h2>What it does</h2>
+<ul>
+<li><strong>Receive audio</strong> &mdash; listen to the radio through the phone speaker or headphones, also in the background. Receptions are saved as recordings automatically, and SSTV pictures are decoded while they come in.</li>
+<li><strong>Satellites</strong> &mdash; pass predictions, sky view, an AR view over the camera image, pass quality at your site, live Doppler tuning of the radio during a pass, and hands-free recording of a whole pass.</li>
+<li><strong>APRS</strong> &mdash; stations from APRS-IS and from your radio on one map, a monitor and message list of the frames the radio decodes, optional RX iGate.</li>
+<li><strong>Radio</strong> &mdash; frequency, RSSI and battery, time and position sync, channel programming, all radio settings and a backup of the factory calibration.</li>
+</ul>
+<h2>Pages</h2>
+<ul>
+<li><a href="guide.html" data-keep-lang>User guide</a> &mdash; how to use each tab</li>
+<li><a href="support.html" data-keep-lang>Support</a> &mdash; getting started, common questions, how to report a problem</li>
+<li><a href="privacy.html" data-keep-lang>Privacy policy</a> &mdash; no accounts, no ads, no tracking</li>
+<li><a href="https://github.com/f0c/uvk10bleplus/issues">Report a problem or ask a question</a> (GitHub Issues)</li>
+</ul>
+<div class="note">Requires a UV-K10 Pro with Bluetooth. The map and satellite features also work without a radio.</div>
+      </article>
+      <article data-lang="zh-Hans">
+<div class="hero"><img src="images/icon.png" alt="" /><div><h1>BLE Asst Plus for UV-K10 Pro</h1>
+<div class="meta">iPhone &middot; iOS 16.0 及以上 &middot; 免费</div></div></div>
+<p>UV-K10 Pro 业余无线电手台的蓝牙配套应用。在手机上收听电台、自动保存每次接收的录音、实时解码 SSTV 图片、在地图上看 APRS，跟踪业余卫星并实时修正多普勒。</p>
+<div class="shots"><img src="images/shot1.png" alt="" loading="lazy" /><img src="images/shot2.png" alt="" loading="lazy" /><img src="images/shot3.png" alt="" loading="lazy" /><img src="images/shot4.png" alt="" loading="lazy" /><img src="images/shot5.png" alt="" loading="lazy" /></div>
+<h2>功能</h2>
+<ul>
+<li><strong>接收音频</strong> —— 用手机喇叭或耳机收听电台，切到后台也能听。有信号就自动录音，SSTV 图片边收边解。</li>
+<li><strong>卫星</strong> —— 过境预报、天空图、摄像头 AR 视角、本地过境质量，过境时实时给电台修正多普勒，整段过境自动录音。</li>
+<li><strong>APRS</strong> —— APRS-IS 和电台收到的台站显示在同一张地图上，电台解出的帧有监听和消息列表，可选 RX iGate。</li>
+<li><strong>电台</strong> —— 频率、信号强度和电量，同步时间和位置，写频道，全部电台设置，备份出厂校准数据。</li>
+</ul>
+<h2>页面</h2>
+<ul>
+<li><a href="guide.html" data-keep-lang>使用说明</a> —— 各页面怎么用</li>
+<li><a href="support.html" data-keep-lang>技术支持</a> —— 入门、常见问题、怎么反馈</li>
+<li><a href="privacy.html" data-keep-lang>隐私政策</a> —— 不注册、无广告、不追踪</li>
+<li><a href="https://github.com/f0c/uvk10bleplus/issues">反馈问题或提问</a>（GitHub Issues）</li>
+</ul>
+<div class="note">需要带蓝牙的 UV-K10 Pro。地图和卫星功能不连电台也能用。</div>
+      </article>
+      <div class="footer">
+        <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
+        <span>Independent app, not affiliated with the radio's manufacturer.</span>
+      </div>
+    </main>
+  </div>
+  <script>
+    (function () {
+      const supported = ["en", "zh-Hans"];
+      const titles = {
+        "en": "BLE Asst Plus for UV-K10 Pro",
+        "zh-Hans": "BLE Asst Plus for UV-K10 Pro"
+      };
+      function detectLang() {
+        const q = new URLSearchParams(window.location.search).get("lang");
+        if (q && supported.includes(q)) return q;
+        const nav = (navigator.language || "en").toLowerCase();
+        if (nav.startsWith("zh")) return "zh-Hans";
+        return "en";
+      }
+      function setLang(lang) {
+        if (!supported.includes(lang)) lang = "en";
+        document.documentElement.lang = lang;
+        document.title = titles[lang];
+        document.querySelectorAll("[data-lang]").forEach(el => el.classList.toggle("active", el.getAttribute("data-lang") === lang));
+        document.querySelectorAll(".lang-btn").forEach(b => b.classList.toggle("active", b.getAttribute("data-target") === lang));
+        document.querySelectorAll(".site-nav a, a[data-keep-lang]").forEach(a => {
+          a.href = a.getAttribute("href").split("?")[0] + "?lang=" + encodeURIComponent(lang);
+        });
+      }
+      document.querySelectorAll(".lang-btn").forEach(btn => btn.addEventListener("click", () => {
+        const lang = btn.getAttribute("data-target");
+        setLang(lang);
+        history.replaceState(null, "", "?lang=" + encodeURIComponent(lang));
+      }));
+      setLang(detectLang());
+    })();
+  </script>
+</body>
+</html>
