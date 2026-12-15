@@ -34,7 +34,7 @@
       line-height: 1.65;
     }
     .wrap {
-      max-width: 820px;
+      max-width: 860px;
       margin: 0 auto;
       padding: 28px 18px 64px;
     }
@@ -67,7 +67,7 @@
       box-shadow: 0 2px 12px rgba(0,0,0,0.06);
     }
     h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
-    .meta { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+    .meta { color: var(--muted); font-size: 14px; margin-bottom: 12px; }
     h2 { font-size: 18px; margin: 26px 0 10px; }
     p, li { font-size: 15px; }
     ul, ol { padding-left: 20px; }
@@ -96,10 +96,75 @@
     [data-lang].active { display: block; }
     .site-nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 18px; font-size: 14px; }
     .site-nav a.here { font-weight: 600; color: var(--text); }
-    .hero { display: flex; gap: 18px; align-items: center; margin-bottom: 8px; }
-    .hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 6px rgba(0,0,0,0.15); }
-    .shots { display: flex; gap: 12px; overflow-x: auto; margin: 18px 0 6px; }
-    .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--border); }
+    .hero-download {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .hero { display: flex; gap: 18px; align-items: center; flex: 1 1 320px; }
+    .hero img { width: 84px; height: 84px; border-radius: 19px; box-shadow: 0 1px 6px rgba(0,0,0,0.15); flex-shrink: 0; }
+    .store-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn-store {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent);
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 9px 16px;
+      border-radius: 999px;
+      text-decoration: none !important;
+      transition: opacity 0.15s ease;
+    }
+    .btn-store:hover { opacity: 0.9; }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border);
+      background: var(--box);
+      color: var(--text) !important;
+      font-weight: 500;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      text-decoration: none !important;
+    }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent) !important; }
+    .qr-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: var(--box);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .qr-box img {
+      width: 112px;
+      height: 112px;
+      border-radius: 8px;
+      background: #ffffff;
+      padding: 4px;
+      display: block;
+    }
+    .qr-box span { font-size: 12px; color: var(--muted); }
+    .banner {
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin: 14px 0 8px;
+      display: block;
+    }
+    .shots { display: flex; gap: 12px; overflow-x: auto; margin: 14px 0 6px; padding-bottom: 4px; }
+    .shots img { height: 420px; border-radius: 14px; border: 1px solid var(--border); flex-shrink: 0; }
     h3 { font-size: 16px; margin: 18px 0 6px; }
   </style>
 </head>
@@ -112,50 +177,94 @@
     <nav class="site-nav"><a href="index.html" class="here">Home / 首页</a><a href="guide.html">Guide / 使用说明</a><a href="support.html">Support / 支持</a><a href="privacy.html">Privacy / 隐私</a></nav>
     <main class="card">
       <article data-lang="en">
-<div class="hero"><img src="images/icon.png" alt="" /><div><h1>BLE Asst Plus for UV-K10 Pro</h1>
-<div class="meta">iPhone &middot; iOS 16.0 or later &middot; free</div></div></div>
+<div class="hero-download">
+  <div class="hero">
+    <img src="images/icon.png" alt="BLE Asst Plus for UV-K10 Pro icon" />
+    <div>
+      <h1>BLE Asst Plus for UV-K10 Pro</h1>
+      <div class="meta">iPhone &middot; iOS 16.0 or later &middot; Free on the App Store</div>
+      <div class="store-actions">
+        <a class="btn-store" href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">Download on the App Store &rarr;</a>
+        <a class="btn-outline" href="guide.html" data-keep-lang>User Guide</a>
+      </div>
+    </div>
+  </div>
+  <a class="qr-box" href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">
+    <img src="images/appstore-qr.png" alt="Scan to open App Store" />
+    <span>Scan for App Store</span>
+  </a>
+</div>
 <p>A Bluetooth companion for the UV-K10 Pro handheld amateur radio. Hear the radio on your phone, record every reception, decode SSTV pictures live, follow APRS on the map and work amateur satellites with live Doppler tuning.</p>
-<div class="shots"><img src="images/shot1.png" alt="" loading="lazy" /><img src="images/shot2.png" alt="" loading="lazy" /><img src="images/shot3.png" alt="" loading="lazy" /><img src="images/shot4.png" alt="" loading="lazy" /><img src="images/shot5.png" alt="" loading="lazy" /></div>
+<img class="banner" src="images/app-banner.jpg" alt="BLE Asst Plus for UV-K10 Pro feature showcase" />
+<div class="shots"><img src="images/promo1-sstv.jpg" alt="Live SSTV decoding" loading="lazy" /><img src="images/promo2-library.jpg" alt="Recordings and SSTV library" loading="lazy" /><img src="images/promo3-pass.jpg" alt="Satellite pass tracking and recording" loading="lazy" /><img src="images/promo4-radio.jpg" alt="Radio control and settings" loading="lazy" /><img src="images/promo5-passes.jpg" alt="Satellite pass predictions" loading="lazy" /></div>
 <h2>What it does</h2>
 <ul>
-<li><strong>Receive audio</strong> &mdash; listen to the radio through the phone speaker or headphones, also in the background. Receptions are saved as recordings automatically, and SSTV pictures are decoded while they come in.</li>
-<li><strong>Satellites</strong> &mdash; pass predictions, sky view, an AR view over the camera image, pass quality at your site, live Doppler tuning of the radio during a pass, and hands-free recording of a whole pass.</li>
+<li><strong>Receive audio &amp; live SSTV</strong> &mdash; listen to the radio through the phone speaker or headphones, also in the background. Receptions are saved as recordings automatically, and SSTV pictures (Robot 36, etc.) are decoded while they come in.</li>
+<li><strong>Satellites</strong> &mdash; pass predictions, sky view, an AR view over the camera image, pass quality with terrain and buildings at your site, live Doppler tuning of the radio during a pass, and hands-free recording of a whole pass.</li>
 <li><strong>APRS</strong> &mdash; stations from APRS-IS and from your radio on one map, a monitor and message list of the frames the radio decodes, optional RX iGate.</li>
-<li><strong>Radio</strong> &mdash; frequency, RSSI and battery, time and position sync, channel programming, all radio settings and a backup of the factory calibration.</li>
+<li><strong>Radio</strong> &mdash; VFO A/B frequency, RSSI and battery, time and position sync, 1,024-channel programming (<code>.csv</code>/<code>.bin</code>), all radio settings applied live without a restart, and factory calibration backup/restore.</li>
 </ul>
-<h2>Radio firmware</h2>
+<h2>Radio firmware &amp; Web Flasher</h2>
 <p>The app is made for a UV-K10 Pro running the companion custom firmware, an open-source firmware based on F4HWN. It adds what the app needs for receive audio (listening, recordings, live SSTV), live Doppler tuning during satellite passes and applying settings without a restart.</p>
-<p>The firmware is installed from a computer with a USB-C cable, using the <a href="https://f0c.github.io/uv-k10-pro-flasher/">web flasher</a> in Chrome or Edge; no download or tools are needed. Step-by-step instructions: <a href="guide.html#firmware" data-keep-lang>User guide &rarr; Install the firmware</a>. Source code: <a href="https://github.com/f0c/uv-k10-pro-firmware-custom">GitHub</a>.</p>
+<p>The firmware is installed from a computer with a USB-C cable, using the <a href="https://f0c.github.io/uv-k10-pro-flasher/" target="_blank" rel="noopener">Web Flasher</a> in Chrome or Edge; no download or tools are needed. Step-by-step instructions: <a href="guide.html#firmware" data-keep-lang>User guide &rarr; Install the firmware</a>.</p>
+<ul>
+<li><a href="https://f0c.github.io/uv-k10-pro-flasher/" target="_blank" rel="noopener">UV-K10 Pro Web Flasher</a> &mdash; flash firmware &amp; overlay apps directly in Chrome / Edge</li>
+<li><a href="https://github.com/f0c/uv-k10-pro-firmware-custom" target="_blank" rel="noopener">Custom Firmware Repository (GitHub)</a> &mdash; source code &amp; releases</li>
+<li><a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/" target="_blank" rel="noopener">Firmware Online User Manual</a> &mdash; multilingual manual with LCD screenshots &amp; 51-app catalog</li>
+</ul>
 <h2>Pages</h2>
 <ul>
-<li><a href="guide.html" data-keep-lang>User guide</a> &mdash; how to use each tab</li>
+<li><a href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">App Store &mdash; BLE Asst Plus for UV-K10 Pro</a></li>
+<li><a href="guide.html" data-keep-lang>User guide</a> &mdash; how to set up and use each tab</li>
 <li><a href="support.html" data-keep-lang>Support</a> &mdash; getting started, common questions, how to report a problem</li>
 <li><a href="privacy.html" data-keep-lang>Privacy policy</a> &mdash; no accounts, no ads, no tracking</li>
-<li><a href="https://github.com/f0c/uvk10bleplus/issues">Report a problem or ask a question</a> (GitHub Issues)</li>
+<li><a href="https://github.com/f0c/uvk10bleplus/issues" target="_blank" rel="noopener">Report a problem or ask a question</a> (GitHub Issues)</li>
 </ul>
 <div class="note">Requires a UV-K10 Pro with Bluetooth and the companion firmware. The map and satellite predictions also work without a radio.</div>
       </article>
       <article data-lang="zh-Hans">
-<div class="hero"><img src="images/icon.png" alt="" /><div><h1>BLE Asst Plus for UV-K10 Pro</h1>
-<div class="meta">iPhone &middot; iOS 16.0 及以上 &middot; 免费</div></div></div>
+<div class="hero-download">
+  <div class="hero">
+    <img src="images/icon.png" alt="BLE Asst Plus for UV-K10 Pro 图标" />
+    <div>
+      <h1>BLE Asst Plus for UV-K10 Pro</h1>
+      <div class="meta">iPhone &middot; iOS 16.0 及以上 &middot; App Store 免费下载</div>
+      <div class="store-actions">
+        <a class="btn-store" href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">前往 App Store 下载 &rarr;</a>
+        <a class="btn-outline" href="guide.html" data-keep-lang>查看使用说明</a>
+      </div>
+    </div>
+  </div>
+  <a class="qr-box" href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">
+    <img src="images/appstore-qr.png" alt="扫码打开 App Store" />
+    <span>扫码前往 App Store</span>
+  </a>
+</div>
 <p>UV-K10 Pro 业余无线电手台的蓝牙配套应用。在手机上收听电台、自动保存每次接收的录音、实时解码 SSTV 图片、在地图上看 APRS，跟踪业余卫星并实时修正多普勒。</p>
-<div class="shots"><img src="images/shot1.png" alt="" loading="lazy" /><img src="images/shot2.png" alt="" loading="lazy" /><img src="images/shot3.png" alt="" loading="lazy" /><img src="images/shot4.png" alt="" loading="lazy" /><img src="images/shot5.png" alt="" loading="lazy" /></div>
-<h2>功能</h2>
+<img class="banner" src="images/app-banner.jpg" alt="BLE Asst Plus for UV-K10 Pro 功能展示横幅" />
+<div class="shots"><img src="images/promo1-sstv.jpg" alt="实时 SSTV 解码" loading="lazy" /><img src="images/promo2-library.jpg" alt="录音与图片库" loading="lazy" /><img src="images/promo3-pass.jpg" alt="卫星过境跟踪与录制" loading="lazy" /><img src="images/promo4-radio.jpg" alt="电台控制与设置" loading="lazy" /><img src="images/promo5-passes.jpg" alt="卫星过境预报" loading="lazy" /></div>
+<h2>功能介绍</h2>
 <ul>
-<li><strong>接收音频</strong> —— 用手机喇叭或耳机收听电台，切到后台也能听。有信号就自动录音，SSTV 图片边收边解。</li>
-<li><strong>卫星</strong> —— 过境预报、天空图、摄像头 AR 视角、本地过境质量，过境时实时给电台修正多普勒，整段过境自动录音。</li>
+<li><strong>接收音频与实时 SSTV</strong> —— 用手机喇叭或耳机收听电台，切到后台也能听。有信号就自动录音，SSTV 图片（Robot 36 等）边收边解。</li>
+<li><strong>卫星</strong> —— 过境预报、天空图、摄像头 AR 视角、结合本地地形/建筑的过境质量评估，过境时实时给电台修正多普勒，整段过境自动录音。</li>
 <li><strong>APRS</strong> —— APRS-IS 和电台收到的台站显示在同一张地图上，电台解出的帧有监听和消息列表，可选 RX iGate。</li>
-<li><strong>电台</strong> —— 频率、信号强度和电量，同步时间和位置，写频道，全部电台设置，备份出厂校准数据。</li>
+<li><strong>电台</strong> —— VFO A/B 频率、信号强度和电量，同步时间和位置，1,024 频道写频（<code>.csv</code>/<code>.bin</code>），全部电台设置免重启即时生效，以及出厂校准数据备份与恢复。</li>
 </ul>
-<h2>电台固件</h2>
+<h2>配套电台固件与网页刷机</h2>
 <p>本 app 配合 UV-K10 Pro 上的配套定制固件使用。这是一个基于 F4HWN 的开源固件，加入了 app 需要的功能：接收音频（收听、录音、实时 SSTV）、卫星过境时实时修正多普勒、改设置后不用重启就生效。</p>
-<p>固件用电脑安装：USB-C 数据线连电台，用 Chrome 或 Edge 打开<a href="https://f0c.github.io/uv-k10-pro-flasher/">刷机网页</a>即可，不用下载文件或装工具。详细步骤见<a href="guide.html#firmware" data-keep-lang>使用说明 → 安装固件</a>。源代码：<a href="https://github.com/f0c/uv-k10-pro-firmware-custom">GitHub</a>。</p>
-<h2>页面</h2>
+<p>固件用电脑安装：USB-C 数据线连电台，用 Chrome 或 Edge 打开<a href="https://f0c.github.io/uv-k10-pro-flasher/" target="_blank" rel="noopener">网页刷机工具</a>即可，不用下载文件或装工具。详细步骤见<a href="guide.html#firmware" data-keep-lang>使用说明 → 安装固件</a>。</p>
 <ul>
-<li><a href="guide.html" data-keep-lang>使用说明</a> —— 各页面怎么用</li>
-<li><a href="support.html" data-keep-lang>技术支持</a> —— 入门、常见问题、怎么反馈</li>
+<li><a href="https://f0c.github.io/uv-k10-pro-flasher/" target="_blank" rel="noopener">UV-K10 Pro 网页刷机工具（Web Flasher）</a> —— Chrome / Edge 直接刷写固件与扩展小程序</li>
+<li><a href="https://github.com/f0c/uv-k10-pro-firmware-custom" target="_blank" rel="noopener">定制固件 GitHub 仓库</a> —— 开源代码与版本发布</li>
+<li><a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/" target="_blank" rel="noopener">固件在线使用说明网页</a> —— 多语言手册、电台点阵截屏与 51 个小程序目录</li>
+</ul>
+<h2>页面导航</h2>
+<ul>
+<li><a href="https://apps.apple.com/app/ble-asst-plus-for-uv-k10-pro/id6846593900" target="_blank" rel="noopener">App Store —— BLE Asst Plus for UV-K10 Pro</a></li>
+<li><a href="guide.html" data-keep-lang>使用说明</a> —— 入门配置与各页面详解</li>
+<li><a href="support.html" data-keep-lang>技术支持</a> —— 常见问题与反馈方式</li>
 <li><a href="privacy.html" data-keep-lang>隐私政策</a> —— 不注册、无广告、不追踪</li>
-<li><a href="https://github.com/f0c/uvk10bleplus/issues">反馈问题或提问</a>（GitHub Issues）</li>
+<li><a href="https://github.com/f0c/uvk10bleplus/issues" target="_blank" rel="noopener">反馈问题或提问</a>（GitHub Issues）</li>
 </ul>
 <div class="note">需要带蓝牙、装了配套固件的 UV-K10 Pro。地图和卫星过境预报不连电台也能用。</div>
       </article>
