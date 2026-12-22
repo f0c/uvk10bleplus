@@ -112,6 +112,7 @@
       <button class="lang-btn" data-target="ja">日本語</button>
       <button class="lang-btn" data-target="fr">Français</button>
       <button class="lang-btn" data-target="es">Español</button>
+      <button class="lang-btn" data-target="de">Deutsch</button>
     </nav>
     <nav class="site-nav"><a href="index.html">Home / 首页</a><a href="guide.html">Guide / 使用说明</a><a href="support.html" class="here">Support / 支持</a><a href="privacy.html">Privacy / 隐私</a></nav>
 
@@ -266,6 +267,31 @@
 <p class="meta">BLE Asst Plus for UV-K10 Pro es una app independiente, sin relación con el fabricante de la radio.</p>
       </article>
 
+      <!-- GERMAN -->
+      <article data-lang="de">
+        <h1>BLE Asst Plus for UV-K10 Pro Support</h1>
+        <div class="meta">iOS 16.0 oder neuer &middot; für das UV-K10 Pro Handfunkgerät</div>
+<h2>1. Erste Schritte</h2>
+<ol>
+<li>Schalte Bluetooth am Funkgerät im Menü <strong>GNSS/BLE</strong> ein.</li>
+<li>Öffne <strong>K10 BLE Plus</strong>, tippe auf die Bluetooth-Schaltfläche und verbinde dich mit <code>UV-K10Pro-…</code>.</li>
+<li>Gehe vor jeder Änderung zu <strong>Einstellungen &rarr; Werkskalibrierung</strong> und tippe auf <strong>Sichern</strong>.</li>
+<li>Die Funkgeräteeinstellungen werden beim Verbinden gelesen. Ändere sie in den <strong>Einstellungen</strong> und tippe auf <strong>Funkgerät schreiben</strong>.</li>
+<li>Um das Funkgerät auf dem iPhone zu hören, aktiviere <strong>Empfangsaudio</strong> im Tab Funkgerät. Wenn der Ton abbricht, aktiviere <strong>Bluetooth-Modul-Boost</strong> unten auf dieser Seite: Beim nächsten Audiostart trennt sich Bluetooth für einige Sekunden, um die Verbindung zu beschleunigen, und verbindet sich danach automatisch wieder.</li>
+</ol>
+<h2>2. Häufige Fragen</h2>
+<ul>
+<li><strong>Das Funkgerät wird nicht angezeigt:</strong> Prüfe, ob Bluetooth im Menü eingeschaltet ist und kein anderes Smartphone oder Computer verbunden ist.</li>
+<li><strong>Empfangsaudio bleibt aus:</strong> Die Firmware des Funkgeräts muss Empfangsaudio unterstützen; die App weist darauf hin, wenn das Funkgerät nicht antwortet.</li>
+<li><strong>Kann die App APRS senden?</strong> Nein. APRS wird direkt vom Funkgerät (seine APRS-Sendefunktion) gesendet; die App zeigt an, was das Funkgerät empfängt, und kann es an APRS-IS weiterleiten.</li>
+<li><strong>Ohne Funkgerät:</strong> Die APRS-IS-Karte, Satellitenüberflüge sowie die Offline-Bearbeitung gespeicherter Einstellungen und Kanäle funktionieren auch ohne Verbindung.</li>
+</ul>
+<div class="note"><strong>Problem gefunden?</strong><br />Exportiere das Protokoll unter <strong>Einstellungen &rarr; Diagnose &rarr; Protokoll exportieren</strong> und sende es zusammen mit deiner iOS-Version.</div>
+<h2>3. Kontakt</h2>
+<p><a href="https://github.com/f0c/uvk10bleplus/issues">GitHub Issues</a> &middot; <a href="privacy.html?lang=de">Datenschutzerklärung</a></p>
+<p class="meta">BLE Asst Plus for UV-K10 Pro ist eine unabhängige App und steht in keiner Verbindung zum Hersteller des Funkgeräts.</p>
+      </article>
+
       <div class="footer">
         <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
         <a id="cross-link" href="privacy.html">Privacy Policy / 隐私政策</a>
@@ -275,14 +301,15 @@
 
   <script>
     (function () {
-      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es"];
+      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es", "de"];
       const titles = {
         "en": "BLE Asst Plus for UV-K10 Pro — Support",
         "zh-Hans": "BLE Asst Plus for UV-K10 Pro — 技术支持",
         "zh-Hant": "BLE Asst Plus for UV-K10 Pro — 技術支援",
         "ja": "BLE Asst Plus for UV-K10 Pro — サポート",
         "fr": "BLE Asst Plus for UV-K10 Pro — Assistance",
-        "es": "BLE Asst Plus for UV-K10 Pro — Soporte"
+        "es": "BLE Asst Plus for UV-K10 Pro — Soporte",
+        "de": "BLE Asst Plus for UV-K10 Pro — Support"
       };
       function detectLang() {
         const params = new URLSearchParams(window.location.search);
@@ -294,6 +321,7 @@
         if (nav.startsWith("ja")) return "ja";
         if (nav.startsWith("fr")) return "fr";
         if (nav.startsWith("es")) return "es";
+        if (nav.startsWith("de")) return "de";
         return "en";
       }
       function setLang(lang) {

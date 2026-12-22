@@ -103,6 +103,7 @@
       <button class="lang-btn" data-target="ja">日本語</button>
       <button class="lang-btn" data-target="fr">Français</button>
       <button class="lang-btn" data-target="es">Español</button>
+      <button class="lang-btn" data-target="de">Deutsch</button>
     </nav>
     <nav class="site-nav"><a href="index.html">Home / 首页</a><a href="guide.html">Guide / 使用说明</a><a href="support.html">Support / 支持</a><a href="privacy.html" class="here">Privacy / 隐私</a></nav>
 
@@ -251,6 +252,30 @@
 <p>Los cambios se publican en esta página. Para consultas, visita la <a href="support.html?lang=es">página de soporte</a>.</p>
       </article>
 
+      <!-- GERMAN -->
+      <article data-lang="de">
+        <h1>Datenschutzerklärung</h1>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Gültig ab: 11. Dezember 2026</div>
+<p><strong>BLE Asst Plus for UV-K10 Pro</strong> ist eine iOS-Begleit-App für das Amateurfunk-Handgerät UV-K10 Pro, verbunden über Bluetooth Low Energy. Es gibt keine Benutzerkonten, keine Werbung und keine Analyse- oder Tracking-SDKs. Es handelt sich um eine unabhängige App, die nicht vom Hersteller des Funkgeräts stammt und in keiner Verbindung zu diesem steht.</p>
+<h2>1. Was die App nutzt und warum</h2>
+<ul>
+<li><strong>Bluetooth:</strong> Um dein Funkgerät zu finden und zu verbinden, Kanäle und Einstellungen zu lesen und zu schreiben, Kalibrierungsdaten zu sichern sowie dekodierte APRS-Frames und Empfangsaudio zu empfangen. Mit deiner Erlaubnis bleibt die Verbindung im Hintergrund aktiv (<code>bluetooth-central</code>), damit der Empfang weiterläuft, wenn die App nicht im Vordergrund ist.</li>
+<li><strong>Hintergrundaudio:</strong> Ermöglicht es, das Empfangsaudio des Funkgeräts weiter über Lautsprecher oder Kopfhörer zu hören, wenn die App im Hintergrund läuft.</li>
+<li><strong>Standort (während der Nutzung):</strong> Um deine Position auf der APRS-Karte anzuzeigen, die Position des iPhones an das Funkgerät zu senden, nahegelegene Stationen von APRS-IS abzurufen sowie Satellitenüberflüge und Dopplerverschiebung zu berechnen.</li>
+<li><strong>Kamera und Bewegungssensoren:</strong> Nur für die Satelliten-AR-Ansicht, die die Position des Satelliten über dem Live-Kamerabild einblendet. Es wird nichts aufgenommen oder gespeichert.</li>
+<li><strong>Fotomediathek (nur hinzufügen):</strong> Um empfangene SSTV-Bilder auf Wunsch zu speichern.</li>
+<li><strong>Netzwerk:</strong> Um sich mit öffentlichen APRS-IS-Servern zu verbinden, öffentliche Satellitenbahndaten und -status herunterzuladen und Kartenkacheln zu laden.</li>
+</ul>
+<h2>2. Speicherung</h2>
+<p>Kanäle, Einstellungen, Kalibrierungs-Backups, Aufnahmen, Bilder, APRS-Caches und Protokolle bleiben auf deinem iPhone. Wir betreiben keinen Server, der deine Daten sammelt. Beim Löschen der App werden sie entfernt.</p>
+<h2>3. Weitergabe</h2>
+<p>Wir verkaufen oder teilen keine personenbezogenen Daten. Wenn du das APRS-IS-Gateway aktivierst, werden die von deinem Funkgerät empfangenen APRS-Frames im Rahmen des üblichen Amateurfunkbetriebs an das öffentliche APRS-IS-Netzwerk weitergeleitet; Anfragen an APRS-IS enthalten den angezeigten Kartenausschnitt.</p>
+<h2>4. Kinder</h2>
+<p>Die App erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren (oder dem jeweils geltenden gesetzlichen Mindestalter).</p>
+<h2>5. Änderungen und Kontakt</h2>
+<p>Aktualisierungen dieser Richtlinie werden auf dieser Seite veröffentlicht. Bei Fragen siehe die <a href="support.html?lang=de">Support-Seite</a>.</p>
+      </article>
+
       <div class="footer">
         <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
         <a id="cross-link" href="support.html">Support / 技术支持</a>
@@ -260,14 +285,15 @@
 
   <script>
     (function () {
-      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es"];
+      const supported = ["en", "zh-Hans", "zh-Hant", "ja", "fr", "es", "de"];
       const titles = {
         "en": "BLE Asst Plus for UV-K10 Pro — Privacy Policy",
         "zh-Hans": "BLE Asst Plus for UV-K10 Pro — 隐私政策",
         "zh-Hant": "BLE Asst Plus for UV-K10 Pro — 隱私權政策",
         "ja": "BLE Asst Plus for UV-K10 Pro — プライバシーポリシー",
         "fr": "BLE Asst Plus for UV-K10 Pro — Politique de confidentialité",
-        "es": "BLE Asst Plus for UV-K10 Pro — Política de privacidad"
+        "es": "BLE Asst Plus for UV-K10 Pro — Política de privacidad",
+        "de": "BLE Asst Plus for UV-K10 Pro — Datenschutzerklärung"
       };
       function detectLang() {
         const params = new URLSearchParams(window.location.search);
@@ -279,6 +305,7 @@
         if (nav.startsWith("ja")) return "ja";
         if (nav.startsWith("fr")) return "fr";
         if (nav.startsWith("es")) return "es";
+        if (nav.startsWith("de")) return "de";
         return "en";
       }
       function setLang(lang) {

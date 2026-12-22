@@ -113,7 +113,7 @@
     <main class="card">
       <article data-lang="en">
 <h1>User guide</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; version 1.0</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; version 1.1.0 &middot; radio firmware 1.3.3+</div>
 <h2 data-anchor="firmware">1. Install the firmware</h2>
 <p>The app needs the companion custom firmware on the radio (open source, based on F4HWN; <a href="https://github.com/f0c/uv-k10-pro-firmware-custom">source</a>). Install it once, and again when a new version comes out. You need a computer with Chrome or Edge (Windows, macOS or Linux) and a USB-C data cable. iPhone and iPad browsers cannot connect to the radio.</p>
 <ol>
@@ -141,7 +141,12 @@
 <li><strong>Decode SSTV images</strong> shows the picture live as it comes in. Finished pictures are kept in the picture list.</li>
 <li>If the sound breaks up, turn on <strong>Bluetooth module boost</strong> at the bottom of the page. When audio next starts the Bluetooth link drops for a few seconds, then reconnects faster. Nothing is stored in the radio; switching it off undoes it.</li>
 </ol>
-<div class="note">Receive audio needs radio firmware that supports it. If the radio does not answer, check that the firmware is installed (section 1).</div>
+<div class="note">Receive audio and recording need radio firmware <strong>1.3.3 or later</strong> (with matching overlay apps). Tested on v1.3.3: Doppler SSTV reception, shortwave remote control and recording, normal recording, and APRS decoding.</div>
+<h3>Shortwave remote</h3>
+<ul>
+<li>Shows the live S-unit (IARU Region 1) alongside dBuV, remembers your last tuned frequency and settings (mode, BFO, bandwidth, step, AGC/attenuation, volume, and mute), and offers SSB fine-tuning (&plusmn;10 / &plusmn;25 / &plusmn;50 / &plusmn;100 Hz) plus a speaker mute toggle.</li>
+<li>Shortwave recordings are automatically split and named by frequency and mode (including LSB). Leaving the page or reconnecting after a drop reliably exits shortwave mode.</li>
+</ul>
 <h2>4. Satellites tab</h2>
 <ul>
 <li>The list shows upcoming passes of active amateur satellites at your position. Tap a pass for the sky view: the track, time to rise and set, elevation and Doppler.</li>
@@ -153,7 +158,8 @@
 <ul>
 <li>Stations from APRS-IS and from your radio are shown together, with track history and an age filter.</li>
 <li>The monitor and message list show the APRS frames your radio decodes.</li>
-<li>Optional RX iGate: frames the radio receives are forwarded to APRS-IS (needs your callsign in Settings; the passcode is calculated for you).</li>
+<li>Map details include course, speed, altitude, and weather when present.</li>
+<li>Optional RX iGate: frames the radio receives are forwarded to APRS-IS with raw info bytes preserved (needs your callsign in Settings; the passcode is calculated for you).</li>
 <li>The app does not transmit APRS; that is done on the radio.</li>
 </ul>
 <h2>6. Channels tab</h2>
@@ -166,13 +172,13 @@
 <li>All radio settings are read when the radio connects. Change them and tap <strong>Write Radio</strong>; they apply without a restart.</li>
 <li><strong>Factory calibration</strong>: back up, export and restore.</li>
 <li><strong>Diagnostics &rarr; Export Log</strong>: send this log along with a problem report.</li>
-<li>The app language can be changed here: English, 简体中文, 繁體中文, 日本語, Français, Español.</li>
+<li>The app language can be changed here: English, 简体中文, 繁體中文, 日本語, Français, Español, Deutsch.</li>
 </ul>
 <p>Questions: see <a href="support.html" data-keep-lang>Support</a>.</p>
       </article>
       <article data-lang="zh-Hans">
 <h1>使用说明</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 1.0 版</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 1.1.0 版 &middot; 电台固件 1.3.3+</div>
 <h2 data-anchor="firmware">1. 安装固件</h2>
 <p>app 需要电台装上配套的定制固件（开源，基于 F4HWN；<a href="https://github.com/f0c/uv-k10-pro-firmware-custom">源代码</a>）。装一次即可，出新版本时再更新。需要一台装了 Chrome 或 Edge 的电脑（Windows、macOS 或 Linux）和一根 USB-C 数据线。iPhone 和 iPad 的浏览器不能连电台。</p>
 <ol>
@@ -200,7 +206,12 @@
 <li><strong>解 SSTV 图</strong>：边收边显示图片，收完的图片保存在图片列表里。</li>
 <li>如果声音断断续续，打开页面底部的<strong>蓝牙模块加速</strong>。下次开始接收音频时蓝牙会断开几秒，重连后更快。电台里不保存任何东西，关机就恢复原样。</li>
 </ol>
-<div class="note">接收音频需要电台固件支持。电台不回应时，检查是否装了固件（第 1 节）。</div>
+<div class="note">接收音频与录音需要电台固件 <strong>1.3.3 或更新版本</strong>（小程序需与固件同步更新）。v1.3.3 发布前已实测：多普勒 SSTV 接收、短波遥控与录音、普通录音以及 APRS 解码。</div>
+<h3>短波遥控</h3>
+<ul>
+<li>同步显示 IARU Region 1 标准的 S 级与 dBuV，自动记忆上次收听频率与参数（模式、BFO、带宽、步进、AGC/衰减、音量与静音），提供 SSB 飞梭微调（&plusmn;10 / &plusmn;25 / &plusmn;50 / &plusmn;100 Hz）与「静音机身功放」开关。</li>
+<li>短波录音按频率与模式自动分段命名（含 LSB 标签）。离开页面或断线重连后会自动可靠退出短波模式。</li>
+</ul>
 <h2>4. 卫星页</h2>
 <ul>
 <li>列表显示你所在位置接下来能看到的在轨业余卫星过境。点一次过境看天空图：轨迹、升起和落下的时间、仰角和多普勒。</li>
@@ -212,7 +223,8 @@
 <ul>
 <li>APRS-IS 和电台收到的台站显示在同一张地图上，有轨迹和时间筛选。</li>
 <li>监听和消息列表显示电台解出的 APRS 帧。</li>
-<li>可选 RX iGate：把电台收到的帧转发到 APRS-IS（需要在设置里填呼号，Passcode 自动计算）。</li>
+<li>地图详情同步显示航向、速度、海拔及气象信息。</li>
+<li>可选 RX iGate：把电台收到的帧保留原始信息字节转发到 APRS-IS（需要在设置里填呼号，Passcode 自动计算）。</li>
 <li>app 不发射 APRS，发射由电台完成。</li>
 </ul>
 <h2>6. 频道页</h2>
@@ -225,7 +237,7 @@
 <li>连上电台时读取全部电台设置。修改后点<strong>写入电台</strong>，不用重启就生效。</li>
 <li><strong>出厂校准数据</strong>：备份、导出、恢复。</li>
 <li><strong>诊断 → 导出日志</strong>：反馈问题时附上这个日志。</li>
-<li>可以在这里切换 app 语言：English、简体中文、繁體中文、日本語、Français、Español。</li>
+<li>可以在这里切换 app 语言：English、简体中文、繁體中文、日本語、Français、Español、Deutsch。</li>
 </ul>
 <p>有问题请看<a href="support.html" data-keep-lang>技术支持</a>。</p>
       </article>

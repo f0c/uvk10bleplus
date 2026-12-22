@@ -35,10 +35,10 @@ A Bluetooth companion for the **UV-K10 Pro** handheld amateur radio. Hear the ra
 <table>
   <tr>
     <td><img src="images/promo1-sstv.jpg" alt="Live SSTV decoding" width="160" /></td>
-    <td><img src="images/promo2-library.jpg" alt="Recordings & SSTV library" width="160" /></td>
-    <td><img src="images/promo3-pass.jpg" alt="Satellite pass tracking" width="160" /></td>
-    <td><img src="images/promo4-radio.jpg" alt="Radio control & settings" width="160" /></td>
-    <td><img src="images/promo5-passes.jpg" alt="Satellite pass predictions" width="160" /></td>
+    <td><img src="images/promo2-shortwave.jpg" alt="Shortwave remote control" width="160" /></td>
+    <td><img src="images/promo3-aprs.jpg" alt="APRS map & stations" width="160" /></td>
+    <td><img src="images/promo4-pass.jpg" alt="Satellite pass tracking" width="160" /></td>
+    <td><img src="images/promo5-radio.jpg" alt="Radio control & settings" width="160" /></td>
   </tr>
 </table>
 
@@ -53,7 +53,7 @@ A Bluetooth companion for the **UV-K10 Pro** handheld amateur radio. Hear the ra
 
 ## Companion Firmware & Web Flasher / 配套固件与网页刷机
 
-Receive audio (live listening, recording, SSTV), live satellite Doppler tuning, and instant settings sync require the companion open-source custom firmware on your UV-K10 Pro:
+Receive audio (live listening, recording, SSTV), shortwave remote control, live satellite Doppler tuning, and instant settings sync require the companion open-source custom firmware **v1.3.3 or later** (with matching overlay apps) on your UV-K10 Pro. Tested on v1.3.3: Doppler SSTV reception, shortwave remote control and recording, normal recording, and APRS decoding:
 
 - **Web Flasher / 网页一键刷机工具（Chrome / Edge）**: https://f0c.github.io/uv-k10-pro-flasher/
 - **Custom Firmware Repository / 定制固件源码仓库**: https://github.com/f0c/uv-k10-pro-firmware-custom
