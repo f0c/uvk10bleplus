@@ -113,16 +113,16 @@
     <main class="card">
       <article data-lang="en">
 <h1>User guide</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; version 1.1.0 &middot; radio firmware 1.3.3+</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; radio firmware 1.3.3+</div>
 <h2 data-anchor="firmware">1. Install the firmware</h2>
 <p>The app needs the companion custom firmware on the radio (open source, based on F4HWN; <a href="https://github.com/f0c/uv-k10-pro-firmware-custom">source</a>). Install it once, and again when a new version comes out. You need a computer with Chrome or Edge (Windows, macOS or Linux) and a USB-C data cable. iPhone and iPad browsers cannot connect to the radio.</p>
 <ol>
 <li>If the radio already connects to the app, back up the factory calibration first: <strong>Settings &rarr; Factory calibration &rarr; Back up</strong>. The web flasher also has a <strong>Calibration</strong> tab for a backup over USB.</li>
 <li>On the computer, open the web flasher: <a href="https://f0c.github.io/uv-k10-pro-flasher/">https://f0c.github.io/uv-k10-pro-flasher/</a>. In the app, <strong>Settings &rarr; Install or update firmware &rarr; Send to computer</strong> sends the link.</li>
-<li>Switch the radio off. Hold <strong>PTT</strong> and switch it on, keep holding until a progress bar appears on the screen.</li>
+<li>Switch the radio off. Hold <strong>PTT</strong> and switch it on: the top LED stays lit while the screen stays blank (Bootloader mode).</li>
 <li>Connect the radio to the computer with the USB-C cable.</li>
 <li>Click <strong>Install latest firmware</strong> and choose the radio's serial port. The page downloads the latest release, checks it and writes it in one go; wait until it reaches 100%.</li>
-<li>Switch the radio off and on. The new firmware is running.</li>
+<li>Switch the radio off and on. With the radio booted normally over USB-C, open the <strong>Apps</strong> tab in the web flasher to update the matching overlay apps.</li>
 </ol>
 <div class="note"><strong>If something goes wrong:</strong> flashing does not touch the factory calibration. If the radio does not respond to the power switch, take out the battery and unplug USB for 30 seconds, turn the power switch on, hold PTT, put the battery back and plug in USB, then flash again.</div>
 <h2>2. Connect the radio</h2>
@@ -178,16 +178,16 @@
       </article>
       <article data-lang="zh-Hans">
 <h1>使用说明</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 1.1.0 版 &middot; 电台固件 1.3.3+</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 电台固件 1.3.3+</div>
 <h2 data-anchor="firmware">1. 安装固件</h2>
 <p>app 需要电台装上配套的定制固件（开源，基于 F4HWN；<a href="https://github.com/f0c/uv-k10-pro-firmware-custom">源代码</a>）。装一次即可，出新版本时再更新。需要一台装了 Chrome 或 Edge 的电脑（Windows、macOS 或 Linux）和一根 USB-C 数据线。iPhone 和 iPad 的浏览器不能连电台。</p>
 <ol>
 <li>如果电台已经能连上 app，先备份出厂校准数据：<strong>设置 → 出厂校准数据 → 备份</strong>。刷机网页的 <strong>Calibration</strong> 页也能经 USB 备份。</li>
 <li>在电脑上打开刷机网页：<a href="https://f0c.github.io/uv-k10-pro-flasher/">https://f0c.github.io/uv-k10-pro-flasher/</a>。在 app 的<strong>设置 → 安装或更新固件 → 发到电脑</strong>可以把网址发过去。</li>
-<li>电台关机。按住 <strong>PTT</strong> 再开机，一直按到屏幕出现进度条。</li>
+<li>电台关机。按住 <strong>PTT</strong> 再开机，顶部指示灯常亮、屏幕保持熄灭即进入刷机模式（Bootloader）。</li>
 <li>用 USB-C 数据线连接电台和电脑。</li>
 <li>点 <strong>Install latest firmware</strong>，选电台的串口。网页会下载最新版本、校验并写入，一步完成；等进度到 100%。</li>
-<li>电台关机再开机，新固件就生效了。</li>
+<li>电台关机再开机，新固件即生效。随后在正常开机状态下，于刷机网页的 <strong>Apps</strong> 页同步更新配套小程序。</li>
 </ol>
 <div class="note"><strong>出问题时：</strong>刷机不会改动出厂校准数据。如果拨电源开关后电台没反应：取下电池、拔掉 USB 等 30 秒，先把电源开关拨到开，按住 PTT，再装电池、插 USB，然后重新刷。</div>
 <h2>2. 连接电台</h2>

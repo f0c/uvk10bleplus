@@ -45,6 +45,7 @@ A Bluetooth companion for the **UV-K10 Pro** handheld amateur radio. Hear the ra
 ## Features / 核心功能
 
 - **Receive Audio & Live SSTV / 接收音频与实时 SSTV** — Listen through iPhone speaker or headphones (including in the background), auto-record every reception, and decode SSTV images (`Robot 36`, etc.) live as they arrive.
+- **Shortwave Remote / 短波遥控** — Tune AM / LSB / USB / FM on the shortwave receiver with IARU S-meter & dBuV display, SSB fine-tuning, speaker mute, favorite sync, and auto-split shortwave recordings.
 - **Satellites / 业余卫星** — Pass predictions, sky view, camera AR aiming view, site pass-quality scoring with terrain/buildings, live Doppler tuning over BLE during a pass, and hands-free pass recording.
 - **APRS** — View APRS-IS and radio-decoded stations on one map, browse decoded frames and messages, and optionally enable RX iGate (TX is performed on the radio).
 - **Radio Control & Channels / 电台控制与写频** — Monitor VFO A/B, RSSI, and battery; sync time and GPS position; edit 1,024 memory channels (`.csv` / `.bin`); apply all radio settings live without reboot; back up and restore factory calibration.
