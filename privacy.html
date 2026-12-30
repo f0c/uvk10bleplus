@@ -111,21 +111,32 @@
       <!-- ENGLISH -->
       <article data-lang="en">
         <h1>Privacy Policy</h1>
-        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Effective date: December 11, 2026</div>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Effective date: December 30, 2026</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> is an iOS companion app for the UV-K10 Pro handheld amateur radio, connected over Bluetooth Low Energy. It has no accounts, no advertising and no analytics or tracking SDKs. It is an independent app, not made by or affiliated with the radio's manufacturer.</p>
 <h2>1. What the app uses and why</h2>
 <ul>
 <li><strong>Bluetooth:</strong> to find and connect to your radio, read and write its channels and settings, back up its calibration data, receive the APRS frames it decodes and its receive audio. With your permission the link stays open in the background (<code>bluetooth-central</code>) so reception continues when the app is not in front.</li>
 <li><strong>Background audio:</strong> lets you keep listening to the radio's receive audio through the phone speaker or headphones when the app is in the background.</li>
-<li><strong>Location (while using the app):</strong> to show your position on the APRS map, send the phone's position to the radio, request nearby stations from APRS-IS, and compute satellite passes and Doppler shift.</li>
+<li><strong>Location (while using the app):</strong> to show your position on the APRS map, send the phone's position to the radio, request nearby stations from APRS-IS, compute satellite passes and Doppler shift, find what hills and buildings hide of a pass, and note where a recording was made. The place of a recording is kept on the phone only.</li>
 <li><strong>Camera and motion sensors:</strong> only for the satellite AR view, which draws the satellite's position over the live camera image. Nothing is recorded or stored.</li>
 <li><strong>Photo library (add only):</strong> to save received SSTV pictures when you choose to.</li>
-<li><strong>Network:</strong> to connect to public APRS-IS servers, download public satellite orbit data and status, and load map tiles.</li>
+<li><strong>Network:</strong> to connect to public APRS-IS servers, download public satellite orbit data and status, load map tiles, and use the services listed under “Services the app contacts”.</li>
 </ul>
 <h2>2. Storage</h2>
 <p>Channels, settings, calibration backups, recordings, pictures, APRS caches and logs stay on your iPhone. We run no server that collects your data. Deleting the app removes them.</p>
 <h2>3. Sharing</h2>
 <p>We do not sell or share personal data. When you enable the APRS-IS gateway, the APRS frames your radio receives are forwarded to the public APRS-IS network as part of normal amateur radio operation; requests to APRS-IS include the map area you are looking at.</p>
+<p>APRS messages, beacons and objects that you send through your radio go out over the air with your callsign, and beacons with your position. They are public, and other stations may pass them on to the Internet.</p>
+<h3>Services the app contacts</h3>
+<ul>
+<li><strong>APRS-IS</strong> (aprs2.net): the callsign you set and the map area you are looking at.</li>
+<li><strong>Maps</strong> (OpenStreetMap, Apple Maps): the map tiles of the area you are looking at.</li>
+<li><strong>Terrain heights</strong> (public elevation tiles on Amazon Web Services): to rate satellite passes with the hills around you, the app loads the tiles for about 25 km around your position, or around the place you choose. These requests show the area, not your exact position.</li>
+<li><strong>Buildings</strong> (Overpass API of OpenStreetMap): only when you use the page for choosing a site. The position of that place, rounded to about 200 m, is sent to load the buildings around it.</li>
+<li><strong>Shortwave schedule</strong> (eibispace.de): the public broadcast schedule is downloaded; nothing about you is sent.</li>
+<li><strong>Satellites</strong> (celestrak.org, db.satnogs.org, status.amsat.org) and the <strong>list of radio apps</strong> (GitHub Pages): public data is downloaded; nothing about you is sent.</li>
+</ul>
+<p>As with any connection, these services see your IP address. Their own privacy policies apply.</p>
 <h2>4. Children</h2>
 <p>The app does not knowingly collect personal information from children under 13 (or the age of digital consent where you live).</p>
 <h2>5. Changes and contact</h2>
@@ -135,21 +146,32 @@
       <!-- SIMPLIFIED CHINESE -->
       <article data-lang="zh-Hans">
         <h1>隐私政策</h1>
-        <div class="meta">应用：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 11 日</div>
+        <div class="meta">应用：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 30 日</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> 是 UV-K10 Pro 业余无线电手台的 iOS 配套应用，通过低功耗蓝牙连接电台。不需要注册，没有广告，不含任何统计或追踪 SDK。本应用是独立开发的，与电台厂商没有关联。</p>
 <h2>1. 用到哪些权限、做什么用</h2>
 <ul>
 <li><strong>蓝牙：</strong>查找并连接电台，读写频道和设置，备份校准数据，接收电台解出的 APRS 帧和接收音频。经你允许后，应用在后台时蓝牙连接保持（<code>bluetooth-central</code>），接收不中断。</li>
 <li><strong>后台音频：</strong>应用切到后台时，仍可用手机扬声器或耳机继续收听电台的接收音频。</li>
-<li><strong>位置（使用期间）：</strong>在 APRS 地图上显示你的位置、把手机位置发给电台、向 APRS-IS 请求附近台站，以及计算卫星过境和多普勒频移。</li>
+<li><strong>位置（使用期间）：</strong>在 APRS 地图上显示你的位置、把手机位置发给电台、向 APRS-IS 请求附近台站，计算卫星过境和多普勒频移，判断过境被山和建筑挡住多少，以及记下录音的地点。录音地点只保存在手机里。</li>
 <li><strong>相机和运动传感器：</strong>只用于卫星 AR 视角，在摄像头画面上标出卫星位置，不录像、不保存。</li>
 <li><strong>相册（仅添加）：</strong>在你选择时保存收到的 SSTV 图片。</li>
-<li><strong>网络：</strong>连接公开的 APRS-IS 服务器，下载公开的卫星轨道数据和状态，加载地图。</li>
+<li><strong>网络：</strong>连接公开的 APRS-IS 服务器，下载公开的卫星轨道数据和状态，加载地图，以及使用“应用会连接的服务”中列出的服务。</li>
 </ul>
 <h2>2. 数据保存</h2>
 <p>频道、设置、校准备份、录音、图片、APRS 缓存和日志都只保存在你的 iPhone 上。我们不运营任何收集你数据的服务器，删除应用即可全部清除。</p>
 <h2>3. 共享</h2>
 <p>我们不出售也不共享个人数据。开启 APRS-IS 网关后，电台收到的 APRS 帧会按业余无线电的惯例转发到公开的 APRS-IS 网络；向 APRS-IS 的请求中包含你正在查看的地图范围。</p>
+<p>你通过电台发出的 APRS 消息、信标和对象会带着你的呼号在空中发射，信标还包含你的位置。这些内容是公开的，其他电台可能会把它们转发到互联网。</p>
+<h3>应用会连接的服务</h3>
+<ul>
+<li><strong>APRS-IS</strong>（aprs2.net）：发送你设置的呼号和正在查看的地图范围。</li>
+<li><strong>地图</strong>（OpenStreetMap、Apple 地图）：请求你正在查看区域的地图。</li>
+<li><strong>地形高程</strong>（Amazon Web Services 上的公开高程数据）：为了按周围的山评估卫星过境，应用会下载你所在位置或你选定地点周围约 25 公里的高程图块。这些请求只反映大致区域，不含你的精确位置。</li>
+<li><strong>建筑</strong>（OpenStreetMap 的 Overpass API）：只在你使用选址页面时。会发送该地点的位置（取整到约 200 米），用来下载周围的建筑。</li>
+<li><strong>短波时刻表</strong>（eibispace.de）：下载公开的广播时刻表，不发送与你有关的信息。</li>
+<li><strong>卫星数据</strong>（celestrak.org、db.satnogs.org、status.amsat.org）和<strong>电台小程序列表</strong>（GitHub Pages）：只下载公开数据，不发送与你有关的信息。</li>
+</ul>
+<p>和任何网络连接一样，这些服务会看到你的 IP 地址，并适用它们各自的隐私政策。</p>
 <h2>4. 未成年人</h2>
 <p>本应用不会有意收集 13 岁以下（或你所在地法定年龄以下）未成年人的个人信息。</p>
 <h2>5. 更新与联系</h2>
@@ -159,21 +181,32 @@
       <!-- TRADITIONAL CHINESE -->
       <article data-lang="zh-Hant">
         <h1>隱私權政策</h1>
-        <div class="meta">應用程式：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 11 日</div>
+        <div class="meta">應用程式：BLE Asst Plus for UV-K10 Pro &middot; 生效日期：2026 年 12 月 30 日</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> 是 UV-K10 Pro 業餘無線電手持機的 iOS 配套應用程式，透過低功耗藍牙連接電台。無須註冊、沒有廣告，不含任何分析或追蹤 SDK。本應用程式為獨立開發，與電台廠商無關。</p>
 <h2>1. 使用哪些權限、用途為何</h2>
 <ul>
 <li><strong>藍牙：</strong>搜尋並連接電台，讀寫頻道與設定，備份校準資料，接收電台解出的 APRS 封包與接收音訊。經你允許後，應用程式在背景時藍牙連線保持（<code>bluetooth-central</code>），接收不中斷。</li>
 <li><strong>背景音訊：</strong>應用程式切到背景時，仍可用手機揚聲器或耳機繼續收聽電台的接收音訊。</li>
-<li><strong>位置（使用期間）：</strong>在 APRS 地圖顯示你的位置、將手機位置傳給電台、向 APRS-IS 請求附近台站，以及計算衛星過境與都卜勒頻移。</li>
+<li><strong>位置（使用期間）：</strong>在 APRS 地圖顯示你的位置、將手機位置傳給電台、向 APRS-IS 請求附近台站，計算衛星過境與都卜勒頻移，判斷過境被山和建築擋住多少，以及記下錄音的地點。錄音地點只儲存在手機裡。</li>
 <li><strong>相機與動作感測器：</strong>僅用於衛星 AR 視角，在相機畫面上標出衛星位置，不錄影、不儲存。</li>
 <li><strong>相簿（僅新增）：</strong>在你選擇時儲存收到的 SSTV 圖片。</li>
-<li><strong>網路：</strong>連線公開的 APRS-IS 伺服器，下載公開的衛星軌道資料與狀態，載入地圖。</li>
+<li><strong>網路：</strong>連線公開的 APRS-IS 伺服器，下載公開的衛星軌道資料與狀態，載入地圖，以及使用「應用程式會連線的服務」中列出的服務。</li>
 </ul>
 <h2>2. 資料儲存</h2>
 <p>頻道、設定、校準備份、錄音、圖片、APRS 快取與日誌皆只儲存在你的 iPhone。我們不營運任何收集資料的伺服器，刪除應用程式即可全部清除。</p>
 <h2>3. 共享</h2>
 <p>我們不出售也不共享個人資料。啟用 APRS-IS 閘道後，電台收到的 APRS 封包會依業餘無線電慣例轉送到公開的 APRS-IS 網路；向 APRS-IS 的請求包含你正在查看的地圖範圍。</p>
+<p>你透過電台發出的 APRS 訊息、信標與物件會帶著你的呼號在空中發射，信標還包含你的位置。這些內容是公開的，其他電台可能會把它們轉發到網際網路。</p>
+<h3>應用程式會連線的服務</h3>
+<ul>
+<li><strong>APRS-IS</strong>（aprs2.net）：傳送你設定的呼號與正在查看的地圖範圍。</li>
+<li><strong>地圖</strong>（OpenStreetMap、Apple 地圖）：請求你正在查看區域的地圖。</li>
+<li><strong>地形高程</strong>（Amazon Web Services 上的公開高程資料）：為了依周圍的山評估衛星過境，應用程式會下載你所在位置或你選定地點周圍約 25 公里的高程圖磚。這些請求只反映大致區域，不含你的精確位置。</li>
+<li><strong>建築</strong>（OpenStreetMap 的 Overpass API）：僅在你使用選址頁面時。會傳送該地點的位置（取整到約 200 公尺），用來下載周圍的建築。</li>
+<li><strong>短波時刻表</strong>（eibispace.de）：下載公開的廣播時刻表，不傳送與你有關的資訊。</li>
+<li><strong>衛星資料</strong>（celestrak.org、db.satnogs.org、status.amsat.org）與<strong>電台小程式清單</strong>（GitHub Pages）：只下載公開資料，不傳送與你有關的資訊。</li>
+</ul>
+<p>和任何網路連線一樣，這些服務會看到你的 IP 位址，並適用它們各自的隱私權政策。</p>
 <h2>4. 兒童</h2>
 <p>本應用程式不會刻意收集未滿 13 歲（或當地法定年齡）兒童的個人資料。</p>
 <h2>5. 更新與聯絡</h2>
@@ -183,21 +216,32 @@
       <!-- JAPANESE -->
       <article data-lang="ja">
         <h1>プライバシーポリシー</h1>
-        <div class="meta">アプリ：BLE Asst Plus for UV-K10 Pro &middot; 発効日：2026 年 12 月 11 日</div>
+        <div class="meta">アプリ：BLE Asst Plus for UV-K10 Pro &middot; 発効日：2026 年 12 月 30 日</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> は、UV-K10 Pro アマチュア無線ハンディ機と Bluetooth Low Energy で接続する iOS 用コンパニオンアプリです。アカウント登録、広告、分析・トラッキング SDK はありません。本アプリは独立して開発されたもので、無線機メーカーとは関係ありません。</p>
 <h2>1. 利用する機能と目的</h2>
 <ul>
 <li><strong>Bluetooth：</strong>無線機の検出と接続、チャンネルと設定の読み書き、校正データのバックアップ、無線機が解読した APRS フレームと受信音声の受け取りに使用します。許可された場合、バックグラウンドでも接続を維持します（<code>bluetooth-central</code>）。</li>
 <li><strong>バックグラウンドオーディオ：</strong>アプリがバックグラウンドにあっても、受信音声をスピーカーやイヤホンで聴き続けられます。</li>
-<li><strong>位置情報（使用中のみ）：</strong>APRS 地図での現在地表示、無線機への位置送信、APRS-IS からの周辺局取得、衛星のパスとドップラー補正の計算に使用します。</li>
+<li><strong>位置情報（使用中のみ）：</strong>APRS 地図での現在地表示、無線機への位置送信、APRS-IS からの周辺局取得、衛星のパスとドップラー補正の計算、パスが山や建物に隠れる範囲の判定、録音した場所の記録に使用します。録音の場所は iPhone 内にのみ保存されます。</li>
 <li><strong>カメラとモーションセンサー：</strong>衛星 AR 表示でカメラ映像に衛星の位置を重ねるためだけに使用します。録画・保存はしません。</li>
 <li><strong>写真（追加のみ）：</strong>受信した SSTV 画像を保存するときに使用します。</li>
-<li><strong>ネットワーク：</strong>公開 APRS-IS サーバーへの接続、公開衛星軌道データと状態の取得、地図の読み込みに使用します。</li>
+<li><strong>ネットワーク：</strong>公開 APRS-IS サーバーへの接続、公開衛星軌道データと状態の取得、地図の読み込み、および「アプリが接続するサービス」に挙げたサービスに使用します。</li>
 </ul>
 <h2>2. 保存</h2>
 <p>チャンネル、設定、校正バックアップ、録音、画像、APRS キャッシュ、ログはすべて iPhone 内に保存されます。データを収集するサーバーは運用していません。アプリを削除するとすべて消去されます。</p>
 <h2>3. 第三者提供</h2>
 <p>個人データを販売・共有することはありません。APRS-IS ゲートウェイを有効にすると、無線機が受信した APRS フレームはアマチュア無線の慣行どおり公開の APRS-IS ネットワークへ転送されます。APRS-IS への要求には表示中の地図範囲が含まれます。</p>
+<p>無線機から送信する APRS のメッセージ、ビーコン、オブジェクトは、コールサインとともに電波で送信され、ビーコンには位置が含まれます。これらは公開され、他の局がインターネットへ中継することがあります。</p>
+<h3>アプリが接続するサービス</h3>
+<ul>
+<li><strong>APRS-IS</strong>（aprs2.net）：設定したコールサインと、表示中の地図範囲を送信します。</li>
+<li><strong>地図</strong>（OpenStreetMap、Apple マップ）：表示中の地域の地図を要求します。</li>
+<li><strong>標高データ</strong>（Amazon Web Services 上の公開標高タイル）：周囲の山を考慮して衛星パスを評価するため、現在地または選んだ地点の周囲約 25 km のタイルを読み込みます。この要求からわかるのはおおよその地域で、正確な位置ではありません。</li>
+<li><strong>建物</strong>（OpenStreetMap の Overpass API）：地点選びのページを使うときのみ、その地点の位置（約 200 m に丸めたもの）を送信し、周囲の建物を取得します。</li>
+<li><strong>短波の放送スケジュール</strong>（eibispace.de）：公開スケジュールを取得します。利用者に関する情報は送信しません。</li>
+<li><strong>衛星データ</strong>（celestrak.org、db.satnogs.org、status.amsat.org）と<strong>無線機用アプリの一覧</strong>（GitHub Pages）：公開データを取得するだけで、利用者に関する情報は送信しません。</li>
+</ul>
+<p>通常の通信と同様に、これらのサービスには IP アドレスが伝わります。各サービスのプライバシーポリシーが適用されます。</p>
 <h2>4. 子ども</h2>
 <p>13 歳未満（またはお住まいの地域の法定年齢未満）の子どもから意図的に個人情報を収集することはありません。</p>
 <h2>5. 改定とお問い合わせ</h2>
@@ -207,21 +251,32 @@
       <!-- FRENCH -->
       <article data-lang="fr">
         <h1>Politique de confidentialité</h1>
-        <div class="meta">Application : BLE Asst Plus for UV-K10 Pro &middot; En vigueur le 11 décembre 2026</div>
+        <div class="meta">Application : BLE Asst Plus for UV-K10 Pro &middot; En vigueur le 30 décembre 2026</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> est une application iOS compagnon pour le portatif radioamateur UV-K10 Pro, reliée en Bluetooth Low Energy. Elle n’a ni compte, ni publicité, ni SDK d’analyse ou de suivi. C’est une application indépendante, sans lien avec le fabricant de la radio.</p>
 <h2>1. Ce que l’application utilise et pourquoi</h2>
 <ul>
 <li><strong>Bluetooth :</strong> trouver et connecter votre radio, lire et écrire ses canaux et réglages, sauvegarder son calibrage, recevoir les trames APRS qu’elle décode et son audio reçu. Avec votre accord, la liaison reste ouverte en arrière-plan (<code>bluetooth-central</code>).</li>
 <li><strong>Audio en arrière-plan :</strong> continuer à écouter l’audio reçu par le haut-parleur ou des écouteurs quand l’application est en arrière-plan.</li>
-<li><strong>Localisation (pendant l’utilisation) :</strong> afficher votre position sur la carte APRS, envoyer la position du téléphone à la radio, demander les stations proches à APRS-IS et calculer les passages de satellites et l’effet Doppler.</li>
+<li><strong>Localisation (pendant l’utilisation) :</strong> afficher votre position sur la carte APRS, envoyer la position du téléphone à la radio, demander les stations proches à APRS-IS, calculer les passages de satellites et l’effet Doppler, estimer ce que les collines et les bâtiments en cachent, et noter où un enregistrement a été fait. Le lieu d’un enregistrement reste sur le téléphone.</li>
 <li><strong>Caméra et capteurs de mouvement :</strong> uniquement pour la vue AR des satellites, qui dessine la position du satellite sur l’image de la caméra. Rien n’est enregistré.</li>
 <li><strong>Photos (ajout seulement) :</strong> enregistrer les images SSTV reçues quand vous le choisissez.</li>
-<li><strong>Réseau :</strong> se connecter aux serveurs publics APRS-IS, télécharger les données orbitales et l’état publics des satellites, charger les cartes.</li>
+<li><strong>Réseau :</strong> se connecter aux serveurs publics APRS-IS, télécharger les données orbitales et l’état publics des satellites, charger les cartes et utiliser les services énumérés sous « Services contactés ».</li>
 </ul>
 <h2>2. Stockage</h2>
 <p>Canaux, réglages, sauvegardes de calibrage, enregistrements, images, caches APRS et journaux restent sur votre iPhone. Aucun serveur ne collecte vos données. Supprimer l’application les efface.</p>
 <h2>3. Partage</h2>
 <p>Nous ne vendons ni ne partageons de données personnelles. Si vous activez la passerelle APRS-IS, les trames APRS reçues par la radio sont transmises au réseau public APRS-IS, comme d’usage en radioamateur ; les requêtes à APRS-IS incluent la zone de carte affichée.</p>
+<p>Les messages, balises et objets APRS que vous envoyez par la radio sont émis avec votre indicatif, et les balises avec votre position. Ils sont publics, et d’autres stations peuvent les relayer sur Internet.</p>
+<h3>Services contactés</h3>
+<ul>
+<li><strong>APRS-IS</strong> (aprs2.net) : l’indicatif que vous avez réglé et la zone de carte affichée.</li>
+<li><strong>Cartes</strong> (OpenStreetMap, Apple Plans) : les tuiles de la zone affichée.</li>
+<li><strong>Relief</strong> (tuiles d’altitude publiques sur Amazon Web Services) : pour évaluer les passages de satellites selon les collines alentour, l’application charge les tuiles sur environ 25 km autour de votre position ou du lieu choisi. Ces requêtes révèlent la zone, pas votre position exacte.</li>
+<li><strong>Bâtiments</strong> (API Overpass d’OpenStreetMap) : seulement sur la page de choix d’un site. La position de ce lieu, arrondie à environ 200 m, est envoyée pour charger les bâtiments alentour.</li>
+<li><strong>Grille des ondes courtes</strong> (eibispace.de) : la grille publique est téléchargée ; rien sur vous n’est envoyé.</li>
+<li><strong>Satellites</strong> (celestrak.org, db.satnogs.org, status.amsat.org) et <strong>liste des applications de la radio</strong> (GitHub Pages) : des données publiques sont téléchargées ; rien sur vous n’est envoyé.</li>
+</ul>
+<p>Comme pour toute connexion, ces services voient votre adresse IP. Leurs propres politiques de confidentialité s’appliquent.</p>
 <h2>4. Enfants</h2>
 <p>L’application ne collecte pas sciemment de données personnelles d’enfants de moins de 13 ans (ou de l’âge légal applicable).</p>
 <h2>5. Modifications et contact</h2>
@@ -231,21 +286,32 @@
       <!-- SPANISH -->
       <article data-lang="es">
         <h1>Política de privacidad</h1>
-        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Vigente desde el 11 de diciembre de 2026</div>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Vigente desde el 30 de diciembre de 2026</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> es una app de iOS complementaria para el portátil de radioaficionado UV-K10 Pro, conectada por Bluetooth Low Energy. No tiene cuentas, publicidad ni SDK de análisis o seguimiento. Es una app independiente, sin relación con el fabricante de la radio.</p>
 <h2>1. Qué usa la app y para qué</h2>
 <ul>
 <li><strong>Bluetooth:</strong> encontrar y conectar tu radio, leer y escribir sus canales y ajustes, respaldar su calibración y recibir las tramas APRS que decodifica y su audio recibido. Con tu permiso, el enlace sigue activo en segundo plano (<code>bluetooth-central</code>).</li>
 <li><strong>Audio en segundo plano:</strong> seguir escuchando el audio recibido por el altavoz o los auriculares cuando la app está en segundo plano.</li>
-<li><strong>Ubicación (mientras se usa):</strong> mostrar tu posición en el mapa APRS, enviar la posición del teléfono a la radio, pedir estaciones cercanas a APRS-IS y calcular pasos de satélites y el efecto Doppler.</li>
+<li><strong>Ubicación (mientras se usa):</strong> mostrar tu posición en el mapa APRS, enviar la posición del teléfono a la radio, pedir estaciones cercanas a APRS-IS, calcular pasos de satélites y el efecto Doppler, estimar qué parte tapan las montañas y los edificios, y anotar dónde se hizo una grabación. El lugar de una grabación se guarda solo en el teléfono.</li>
 <li><strong>Cámara y sensores de movimiento:</strong> solo para la vista AR de satélites, que dibuja la posición del satélite sobre la imagen de la cámara. No se graba nada.</li>
 <li><strong>Fotos (solo añadir):</strong> guardar las imágenes SSTV recibidas cuando lo elijas.</li>
-<li><strong>Red:</strong> conectar con servidores públicos APRS-IS, descargar datos orbitales y estado públicos de satélites y cargar mapas.</li>
+<li><strong>Red:</strong> conectar con servidores públicos APRS-IS, descargar datos orbitales y estado públicos de satélites, cargar mapas y usar los servicios indicados en «Servicios con los que conecta la app».</li>
 </ul>
 <h2>2. Almacenamiento</h2>
 <p>Canales, ajustes, respaldos de calibración, grabaciones, imágenes, cachés APRS y registros se quedan en tu iPhone. No operamos ningún servidor que recopile tus datos. Al borrar la app se eliminan.</p>
 <h2>3. Compartir</h2>
 <p>No vendemos ni compartimos datos personales. Si activas la pasarela APRS-IS, las tramas APRS que recibe la radio se reenvían a la red pública APRS-IS, como es habitual en radioafición; las peticiones a APRS-IS incluyen la zona del mapa que estás viendo.</p>
+<p>Los mensajes, balizas y objetos APRS que envías por la radio se emiten con tu indicativo, y las balizas con tu posición. Son públicos, y otras estaciones pueden reenviarlos a Internet.</p>
+<h3>Servicios con los que conecta la app</h3>
+<ul>
+<li><strong>APRS-IS</strong> (aprs2.net): el indicativo que has configurado y la zona del mapa que estás viendo.</li>
+<li><strong>Mapas</strong> (OpenStreetMap, Mapas de Apple): las teselas de la zona que estás viendo.</li>
+<li><strong>Relieve</strong> (teselas públicas de elevación en Amazon Web Services): para valorar los pasos de satélites según las montañas de alrededor, la app carga las teselas de unos 25 km en torno a tu posición o al lugar que elijas. Estas peticiones muestran la zona, no tu posición exacta.</li>
+<li><strong>Edificios</strong> (API Overpass de OpenStreetMap): solo al usar la página para elegir un sitio. Se envía la posición de ese lugar, redondeada a unos 200 m, para cargar los edificios de alrededor.</li>
+<li><strong>Horario de onda corta</strong> (eibispace.de): se descarga el horario público; no se envía nada sobre ti.</li>
+<li><strong>Satélites</strong> (celestrak.org, db.satnogs.org, status.amsat.org) y <strong>lista de apps de la radio</strong> (GitHub Pages): se descargan datos públicos; no se envía nada sobre ti.</li>
+</ul>
+<p>Como en cualquier conexión, estos servicios ven tu dirección IP. Se aplican sus propias políticas de privacidad.</p>
 <h2>4. Menores</h2>
 <p>La app no recopila a sabiendas datos personales de menores de 13 años (o de la edad legal aplicable).</p>
 <h2>5. Cambios y contacto</h2>
@@ -255,21 +321,32 @@
       <!-- GERMAN -->
       <article data-lang="de">
         <h1>Datenschutzerklärung</h1>
-        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Gültig ab: 11. Dezember 2026</div>
+        <div class="meta">App: BLE Asst Plus for UV-K10 Pro &middot; Gültig ab: 30. Dezember 2026</div>
 <p><strong>BLE Asst Plus for UV-K10 Pro</strong> ist eine iOS-Begleit-App für das Amateurfunk-Handgerät UV-K10 Pro, verbunden über Bluetooth Low Energy. Es gibt keine Benutzerkonten, keine Werbung und keine Analyse- oder Tracking-SDKs. Es handelt sich um eine unabhängige App, die nicht vom Hersteller des Funkgeräts stammt und in keiner Verbindung zu diesem steht.</p>
 <h2>1. Was die App nutzt und warum</h2>
 <ul>
 <li><strong>Bluetooth:</strong> Um dein Funkgerät zu finden und zu verbinden, Kanäle und Einstellungen zu lesen und zu schreiben, Kalibrierungsdaten zu sichern sowie dekodierte APRS-Frames und Empfangsaudio zu empfangen. Mit deiner Erlaubnis bleibt die Verbindung im Hintergrund aktiv (<code>bluetooth-central</code>), damit der Empfang weiterläuft, wenn die App nicht im Vordergrund ist.</li>
 <li><strong>Hintergrundaudio:</strong> Ermöglicht es, das Empfangsaudio des Funkgeräts weiter über Lautsprecher oder Kopfhörer zu hören, wenn die App im Hintergrund läuft.</li>
-<li><strong>Standort (während der Nutzung):</strong> Um deine Position auf der APRS-Karte anzuzeigen, die Position des iPhones an das Funkgerät zu senden, nahegelegene Stationen von APRS-IS abzurufen sowie Satellitenüberflüge und Dopplerverschiebung zu berechnen.</li>
+<li><strong>Standort (während der Nutzung):</strong> Um deine Position auf der APRS-Karte anzuzeigen, die Position des iPhones an das Funkgerät zu senden, nahegelegene Stationen von APRS-IS abzurufen, Satellitenüberflüge und Dopplerverschiebung zu berechnen, die Verdeckung durch Berge und Gebäude abzuschätzen und den Ort einer Aufnahme zu notieren. Der Ort einer Aufnahme bleibt auf dem iPhone.</li>
 <li><strong>Kamera und Bewegungssensoren:</strong> Nur für die Satelliten-AR-Ansicht, die die Position des Satelliten über dem Live-Kamerabild einblendet. Es wird nichts aufgenommen oder gespeichert.</li>
 <li><strong>Fotomediathek (nur hinzufügen):</strong> Um empfangene SSTV-Bilder auf Wunsch zu speichern.</li>
-<li><strong>Netzwerk:</strong> Um sich mit öffentlichen APRS-IS-Servern zu verbinden, öffentliche Satellitenbahndaten und -status herunterzuladen und Kartenkacheln zu laden.</li>
+<li><strong>Netzwerk:</strong> Um sich mit öffentlichen APRS-IS-Servern zu verbinden, öffentliche Satellitenbahndaten und -status herunterzuladen, Kartenkacheln zu laden und die unter „Dienste, mit denen sich die App verbindet“ genannten Dienste zu nutzen.</li>
 </ul>
 <h2>2. Speicherung</h2>
 <p>Kanäle, Einstellungen, Kalibrierungs-Backups, Aufnahmen, Bilder, APRS-Caches und Protokolle bleiben auf deinem iPhone. Wir betreiben keinen Server, der deine Daten sammelt. Beim Löschen der App werden sie entfernt.</p>
 <h2>3. Weitergabe</h2>
 <p>Wir verkaufen oder teilen keine personenbezogenen Daten. Wenn du das APRS-IS-Gateway aktivierst, werden die von deinem Funkgerät empfangenen APRS-Frames im Rahmen des üblichen Amateurfunkbetriebs an das öffentliche APRS-IS-Netzwerk weitergeleitet; Anfragen an APRS-IS enthalten den angezeigten Kartenausschnitt.</p>
+<p>APRS-Nachrichten, Baken und Objekte, die du über dein Funkgerät sendest, werden mit deinem Rufzeichen ausgestrahlt, Baken auch mit deiner Position. Sie sind öffentlich, und andere Stationen können sie ins Internet weiterleiten.</p>
+<h3>Dienste, mit denen sich die App verbindet</h3>
+<ul>
+<li><strong>APRS-IS</strong> (aprs2.net): das eingestellte Rufzeichen und der angezeigte Kartenausschnitt.</li>
+<li><strong>Karten</strong> (OpenStreetMap, Apple Karten): die Kacheln des angezeigten Gebiets.</li>
+<li><strong>Geländehöhen</strong> (öffentliche Höhenkacheln bei Amazon Web Services): Um Überflüge anhand der umliegenden Berge zu bewerten, lädt die App die Kacheln im Umkreis von etwa 25 km um deine Position oder den gewählten Ort. Diese Anfragen zeigen das Gebiet, nicht deine genaue Position.</li>
+<li><strong>Gebäude</strong> (Overpass-API von OpenStreetMap): nur auf der Seite zur Standortwahl. Die Position dieses Ortes wird, auf etwa 200 m gerundet, gesendet, um die umliegenden Gebäude zu laden.</li>
+<li><strong>Kurzwellen-Sendeplan</strong> (eibispace.de): Der öffentliche Sendeplan wird heruntergeladen; über dich wird nichts gesendet.</li>
+<li><strong>Satelliten</strong> (celestrak.org, db.satnogs.org, status.amsat.org) und <strong>Liste der Geräte-Apps</strong> (GitHub Pages): Es werden öffentliche Daten heruntergeladen; über dich wird nichts gesendet.</li>
+</ul>
+<p>Wie bei jeder Verbindung sehen diese Dienste deine IP-Adresse. Es gelten ihre eigenen Datenschutzerklärungen.</p>
 <h2>4. Kinder</h2>
 <p>Die App erhebt wissentlich keine personenbezogenen Daten von Kindern unter 13 Jahren (oder dem jeweils geltenden gesetzlichen Mindestalter).</p>
 <h2>5. Änderungen und Kontakt</h2>
