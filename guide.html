@@ -113,7 +113,7 @@
     <main class="card">
       <article data-lang="en">
 <h1>User guide</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; radio firmware 1.3.3+</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro 2.0 &middot; radio firmware 2.0 (1.3.3 or later for the rest)</div>
 <h2 data-anchor="firmware">1. Install the firmware</h2>
 <p>The app needs the companion custom firmware on the radio (open source, based on F4HWN; <a href="https://github.com/f0c/uv-k10-pro-firmware-custom">source</a>). Install it once, and again when a new version comes out. You need a computer with Chrome or Edge (Windows, macOS or Linux) and a USB-C data cable. iPhone and iPad browsers cannot connect to the radio.</p>
 <ol>
@@ -126,60 +126,109 @@
 <li>Switch the radio off and on. With the radio booted normally over USB-C, open the <strong>Apps</strong> tab in the web flasher, tick the apps you want and click <strong>Download &amp; install selected</strong>.</li>
 </ol>
 <div class="note"><strong>If something goes wrong:</strong> flashing does not touch the factory calibration. If the radio does not respond to the power switch, take out the battery and unplug USB for 30 seconds, turn the power switch on, hold PTT, put the battery back and plug in USB, then flash again.</div>
+<p><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> marks what needs app 2.0 <strong>and</strong> radio firmware 2.0. The app never changes the radio without you tapping Write, Install or a similar button.</p>
 <h2>2. Connect the radio</h2>
 <ol>
-<li>On the radio, turn Bluetooth on in the <strong>GNSS/BLE</strong> menu.</li>
-<li>In the app, tap the Bluetooth button and choose <code>UV-K10Pro-…</code>. The app reconnects by itself next time.</li>
-<li>Only one phone or computer can be connected to the radio at a time.</li>
-<li>Back up the factory calibration if you have not yet: <strong>Settings &rarr; Factory calibration &rarr; Back up</strong>.</li>
+<li>On the radio: <strong>MENU &rarr; GNSS/BLE &rarr; BLE</strong>, on.</li>
+<li>In the app, on the <strong>Radio</strong> tab, tap <strong>Connect</strong> and choose <code>UV-K10Pro-…</code>. Next time it reconnects by itself, also after you walked out of range.</li>
+<li>One phone at a time. The manufacturer’s app must be disconnected.</li>
+<li>First thing: <strong>Settings &rarr; Factory calibration &rarr; Back up</strong>, then <strong>Export</strong>. It differs from radio to radio.</li>
 </ol>
 <h2>3. Radio tab</h2>
-<p>Shows the frequency of VFO A and B, dual watch, signal strength and battery. <strong>Sync Time &amp; GPS</strong> sets the radio's clock and position from the phone.</p>
-<h3>Receive audio</h3>
+<p>Shows VFO A and B, signal, battery. Tap a frequency to change it; <strong>Sync Time &amp; GPS</strong> sets the radio’s clock and position from the phone.</p>
+<h3>Listen and record</h3>
 <ol>
-<li>On the Radio tab, open <strong>Monitor, Recordings &amp; SSTV</strong> and turn on receive audio. The radio's audio plays on the phone, also with the app in the background or the screen locked.</li>
-<li><strong>Record every signal</strong> saves each reception as a recording. Recordings are listed on the same page: play, share, delete, or decode SSTV from a recording.</li>
-<li><strong>Decode SSTV images</strong> shows the picture live as it comes in. Finished pictures are kept in the picture list.</li>
-<li>If the sound breaks up, turn on <strong>Bluetooth module boost</strong> at the bottom of the page. When audio next starts the Bluetooth link drops for a few seconds, then reconnects faster. Nothing is stored in the radio; switching it off undoes it.</li>
+<li><strong>Receive Audio &rarr; Monitor, Recordings &amp; SSTV</strong>: turn on receive audio. It goes on in the background and with the screen locked.</li>
+<li>If the sound breaks up, turn on <strong>Bluetooth module boost</strong> at the bottom of the page. The link drops for a few seconds once; switching the radio off undoes it.</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>Audio quality</strong>: 5 bit for SSTV and weak signals, 4 bit for a little more treble.</li>
+<li><strong>Record every signal</strong> saves each reception; <strong>Decode SSTV images</strong> shows pictures as they come in.</li>
 </ol>
-<div class="note">Receive audio and recording need radio firmware <strong>1.3.3 or later</strong> (with matching overlay apps). Tested on v1.3.3: Doppler SSTV reception, shortwave remote control and recording, normal recording, and APRS decoding.</div>
-<h3>Shortwave remote</h3>
+<p>While an app runs on the radio, the phone gets no sound, except from Sat and SW Radio.</p>
+<h3>Find a recording</h3>
 <ul>
-<li>Shows the live S-unit (IARU Region 1) alongside dBuV, remembers your last tuned frequency and settings (mode, BFO, bandwidth, step, AGC/attenuation, volume, and mute), and offers SSB fine-tuning (&plusmn;10 / &plusmn;25 / &plusmn;50 / &plusmn;100 Hz) plus a speaker mute toggle.</li>
-<li>Shortwave recordings are automatically split and named by frequency and mode (including LSB). Leaving the page or reconnecting after a drop reliably exits shortwave mode.</li>
+<li>The search field on top takes a frequency (<code>145.800</code>), a mode, a satellite, a tag, a note or a date.</li>
+<li><strong>Starred</strong>, <strong>Picture</strong>, <strong>Satellites</strong> narrow the list; the funnel sorts by strength or length and sets the period.</li>
+<li>The menu of a recording: star, <strong>Tags and note</strong>, share, decode SSTV from it. Tags, notes and the place stay on this phone.</li>
 </ul>
+<h3>Shortwave remote</h3>
+<ol>
+<li>The radio needs its app <strong>SW Radio</strong> and the shortwave antenna. Opening the page starts it; leaving the page ends it.</li>
+<li>Choose AM, LSB, USB or FM, then a frequency or a band. On SSB fine-tune with BFO.</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>Band scan</strong>: choose a band, tap <strong>Scan</strong>, then tap a peak to tune to it.</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>Station names</strong> come from the EiBi schedule; download it once, it works offline then.</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>SSB offset</strong>: tune to a station of exactly known frequency, bring the pitch right with BFO, <strong>Save as offset</strong>. Kept for each 3 MHz.</li>
+<li><strong>Save Current</strong> stores a station; the radio keeps the list too.</li>
+</ol>
 <h2>4. Satellites tab</h2>
 <ul>
-<li>The list shows upcoming passes of active amateur satellites at your position. Tap a pass for the sky view: the track, time to rise and set, elevation and Doppler.</li>
-<li>The camera button switches to the AR view, which draws the satellite over the camera image to help you point the antenna.</li>
-<li>Pass quality takes the hills around you into account. <strong>Find a Spot</strong> adds buildings and lets you try another place on the map.</li>
-<li>During a pass the app tunes the radio for Doppler continuously. With <strong>Receive and record the pass</strong> on, the app opens the squelch and records the whole pass hands-free (keep the app running in the background, don't swipe it away); <strong>Receive SSTV during the pass</strong> decodes pictures at the same time.</li>
+<li>The list shows the next passes at your position. Tap one for the sky view, the times and the elevation. The camera button draws the satellite over the camera image.</li>
+<li><strong>Pass quality</strong> takes the hills around you into account; <strong>Find a Spot</strong> adds buildings and tries another place.</li>
+<li><strong>Receive and record the pass</strong>: switch it on before the pass and leave the app running, do not swipe it away. The radio opens Sat, follows the Doppler, the phone records and decodes SSTV.</li>
+<li>Satellites nobody has heard lately are left out; an option in the satellite settings lists them.</li>
 </ul>
+<h3>Without the phone: passes to take along <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h3>
+<ol>
+<li>Put the apps <strong>Sat</strong> and <strong>SSTV</strong> on the radio (section 7). For pictures also make a receive place under <strong>SSTV Images</strong>.</li>
+<li><strong>Satellites &rarr; Passes to take along</strong>: tick up to 8 and tap <strong>Send to the radio</strong>. The radio stays on its main screen.</li>
+<li>Let the radio set its clock: menu <code>GNSS</code> on, outdoors, once.</li>
+<li><strong>To listen or talk:</strong> open <strong>Sat</strong> on the radio a few minutes before. It takes the running or next pass, opens the squelch 30 seconds before the start and follows the Doppler. Hold PTT to talk on FM satellites. Left / right choose another pass, MENU takes it.</li>
+<li><strong>For pictures:</strong> open <strong>SSTV</strong> on the radio within the hour before. A pass marked SSTV is followed by itself; for others press 5, choose, MENU. Leave it open: pictures are kept in the radio.</li>
+<li>Back home: <strong>Settings &rarr; Radio storage &rarr; SSTV Images &rarr; Fetch</strong>.</li>
+</ol>
+<div class="note">Without the phone neither app opens by itself, and nothing is recorded. The passes are computed for where you were when you sent them: send new ones after travelling far or after about a week. All keys and messages: <a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/#k10-apps">radio manual, section 8.2</a>.</div>
 <h2>5. Map tab (APRS)</h2>
 <ul>
-<li>Stations from APRS-IS and from your radio are shown together, with track history and an age filter.</li>
-<li>The monitor and message list show the APRS frames your radio decodes.</li>
-<li>Map details include course, speed, altitude, and weather when present.</li>
-<li>Optional RX iGate: frames the radio receives are forwarded to APRS-IS with raw info bytes preserved (needs your callsign in Settings; the passcode is calculated for you).</li>
-<li>The app does not transmit APRS; that is done on the radio.</li>
+<li>Stations from APRS-IS and from your radio on one map, with tracks, course, speed and weather. Choose the period and the map on the right.</li>
+<li><strong>Messages</strong> and the monitor show the frames your radio decodes.</li>
+<li>Optional <strong>RX iGate</strong>: forwards what the radio hears to APRS-IS; needs your callsign in Settings.</li>
+<li>Export tracks as GPX or KML. Map areas you have viewed stay on the phone.</li>
 </ul>
+<h3>Sending through the radio <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h3>
+<ol>
+<li>On the radio: callsign in the menu <code>MyCall</code>, the app <strong>APRS</strong> installed, the main channel on your APRS frequency, FM. Then switch on the menu <code>AprsPh</code>; the app cannot do that.</li>
+<li>SSID, path, symbol and comment: <strong>Settings &rarr; Radio storage &rarr; Station data</strong>.</li>
+<li><strong>Beacon</strong> on the map sends your position; <strong>Messages</strong> sends a text; hold a place on the map for an object.</li>
+<li>The state changes from “Waiting for a clear channel…” to “APRS transmitted”, and to “Received by the other station” for a message that was acknowledged.</li>
+</ol>
+<div class="note">The radio really transmits. Use it only with a licence and where it is allowed.</div>
 <h2>6. Channels tab</h2>
 <ul>
-<li>Read the channels from the radio, edit them, and write them back.</li>
-<li>Import and export <code>.csv</code> or <code>.bin</code> files; exported files are in the Files app under <strong>On My iPhone &rarr; K10 BLE Plus</strong>.</li>
+<li><strong>Read</strong> the channels from the radio, edit them, <strong>write</strong> them back.</li>
+<li>Import and export <code>.csv</code> or <code>.bin</code>; the files are in the Files app under <strong>On My iPhone &rarr; K10 BLE Plus</strong>.</li>
 </ul>
-<h2>7. Settings tab</h2>
+<h2>7. The radio’s storage <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h2>
+<p><strong>Settings &rarr; Radio storage (firmware 2.0)</strong>. Keep the phone near the radio and stay in the app while it writes.</p>
 <ul>
-<li>All radio settings are read when the radio connects. Change them and tap <strong>Write Radio</strong>; they apply without a restart.</li>
-<li><strong>Factory calibration</strong>: back up, export and restore.</li>
-<li><strong>Diagnostics &rarr; Export Log</strong>: send this log along with a problem report.</li>
-<li>The app language can be changed here: English, 简体中文, 繁體中文, 日本語, Français, Español, Deutsch.</li>
+<li><strong>Radio apps:</strong> read the list, then install, update or remove. An update keeps an app’s settings. To begin with: APRS, APRS Log, SW Radio, Sat, SSTV, NAV, RF Log.</li>
+<li><strong>SSTV Images:</strong> make receive and transmit places (128 KB each), fetch what the radio received, write a picture to send.</li>
+<li><strong>Station data:</strong> callsign, SSID, path, symbol, fallback position and comment, and the texts of CW Mem.</li>
+<li><strong>RX/TX Log:</strong> switch on <strong>Keep an RX/TX log</strong> first (Settings &rarr; Firmware 2.0, then Write Radio). <strong>Active frequencies</strong> shows the busiest frequencies and hours.</li>
+<li><strong>Tracks and waypoints:</strong> the radio records them with its app NAV, no phone needed. Fetch them, see them on a map, export GPX or KML; waypoints can be added and changed here.</li>
+<li><strong>Firmware slots:</strong> keep other firmware in slots 1 to 4 and change over. Slots 1 to 4 have channels and settings of their own.</li>
 </ul>
-<p>Questions: see <a href="support.html" data-keep-lang>Support</a>.</p>
+<h2>8. Settings tab</h2>
+<ul>
+<li>The radio’s settings are read when it connects. Change them and tap <strong>Write Radio</strong>; they apply at once.</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>Firmware 2.0</strong>: automatic APRS acknowledgement, periodic beacons, RX/TX log and track. The first two make the radio transmit by itself.</li>
+<li><strong>Factory calibration:</strong> back up, export, restore. Restore only a backup of the same radio.</li>
+<li><strong>Diagnostics &rarr; Export Log:</strong> send it with a problem report.</li>
+<li>Languages: English, 简体中文, 繁體中文, 日本語, Français, Español, Deutsch.</li>
+</ul>
+<h2>9. When something does not work</h2>
+<ul>
+<li><strong>The radio is not found:</strong> menu BLE on? No other phone connected? Is the radio in an app? Go back to its main screen with EXIT.</li>
+<li><strong>No sound on the phone:</strong> an app is running on the radio; or turn receive audio off and on.</li>
+<li><strong>Shortwave does not start:</strong> the app SW Radio is missing or old; update it.</li>
+<li><strong>“The radio does not let the phone transmit”:</strong> switch on the menu AprsPh on the radio.</li>
+<li><strong>RX/TX log empty:</strong> logging was off; it starts when you switch it on.</li>
+<li><strong>UPDATE APP on the radio:</strong> that app does not fit the firmware; update it under Radio apps.</li>
+</ul>
+<p>How to use the radio’s own apps, with their keys: <a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/#k10-apps">radio manual</a>. Questions: <a href="support.html?lang=en">Support</a>.</p>
+
       </article>
       <article data-lang="zh-Hans">
 <h1>使用说明</h1>
-<div class="meta">BLE Asst Plus for UV-K10 Pro &middot; 电台固件 1.3.3+</div>
+<div class="meta">BLE Asst Plus for UV-K10 Pro 2.0 &middot; 电台固件 2.0（其他功能 1.3.3 起）</div>
 <h2 data-anchor="firmware">1. 安装固件</h2>
 <p>app 需要电台装上配套的定制固件（开源，基于 F4HWN；<a href="https://github.com/f0c/uv-k10-pro-firmware-custom">源代码</a>）。装一次即可，出新版本时再更新。需要一台装了 Chrome 或 Edge 的电脑（Windows、macOS 或 Linux）和一根 USB-C 数据线。iPhone 和 iPad 的浏览器不能连电台。</p>
 <ol>
@@ -192,56 +241,105 @@
 <li>电台关机再开机，新固件即生效。随后在正常开机状态下，在刷机网页的 <strong>Apps</strong> 页勾选要装的小程序，点 <strong>Download &amp; install selected</strong>。</li>
 </ol>
 <div class="note"><strong>出问题时：</strong>刷机不会改动出厂校准数据。如果拨电源开关后电台没反应：取下电池、拔掉 USB 等 30 秒，先把电源开关拨到开，按住 PTT，再装电池、插 USB，然后重新刷。</div>
+<p>标 <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> 的功能需要 App 2.0 <strong>和</strong>电台固件 2.0。只有你点了写入、安装这类按钮，App 才会改动电台。</p>
 <h2>2. 连接电台</h2>
 <ol>
-<li>在电台菜单 <strong>GNSS/BLE</strong> 里打开蓝牙。</li>
-<li>在 app 里点蓝牙按钮，选择 <code>UV-K10Pro-…</code>。以后会自动重连。</li>
-<li>电台同一时间只能连一台手机或电脑。</li>
-<li>还没备份的话，先备份出厂校准数据：<strong>设置 → 出厂校准数据 → 备份</strong>。</li>
+<li>电台上：<strong>MENU → GNSS/BLE → BLE</strong>，打开。</li>
+<li>App 的<strong>电台</strong>页点<strong>连接</strong>，选 <code>UV-K10Pro-…</code>。以后会自动重连，走远再回来也会。</li>
+<li>同一时间只能连一台手机。原厂 App 要先断开。</li>
+<li>连上后先做一件事：<strong>设置 → 出厂校准数据 → 备份</strong>，再<strong>导出</strong>。每台电台的校准都不同。</li>
 </ol>
 <h2>3. 电台页</h2>
-<p>显示 A/B 两路频率、双守、信号强度和电量。<strong>同步时间与定位</strong>用手机的时间和位置设置电台。</p>
-<h3>接收音频</h3>
+<p>显示 VFO A、B 的频率、信号和电量。点频率可以改；<strong>同步时间与定位</strong>用手机给电台对时、发位置。</p>
+<h3>收听和录音</h3>
 <ol>
-<li>在电台页点<strong>监听、录音和 SSTV</strong>，打开接收音频。电台的声音在手机上播放，app 切到后台或锁屏也能听。</li>
-<li><strong>有信号就录音</strong>：每次接收自动存成一段录音，列在同一页，可以播放、分享、删除，或从录音里解 SSTV。</li>
-<li><strong>解 SSTV 图</strong>：边收边显示图片，收完的图片保存在图片列表里。</li>
-<li>如果声音断断续续，打开页面底部的<strong>蓝牙模块加速</strong>。下次开始接收音频时蓝牙会断开几秒，重连后更快。电台里不保存任何东西，关机就恢复原样。</li>
+<li><strong>接收音频 → 监听、录音和 SSTV</strong>：打开接收音频。切到后台、锁屏都会继续。</li>
+<li>声音断续时，打开页面底部的<strong>蓝牙模块加速</strong>。蓝牙会断开几秒再连上；关电台就恢复原样。</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>音质</strong>：收 SSTV 和弱信号用 5 位，想要高音多一点用 4 位。</li>
+<li><strong>有信号就录音</strong>会保存每次接收；<strong>解 SSTV 图</strong>边收边显示图片。</li>
 </ol>
-<div class="note">接收音频与录音需要电台固件 <strong>1.3.3 或更新版本</strong>（小程序需与固件同步更新）。v1.3.3 发布前已实测：多普勒 SSTV 接收、短波遥控与录音、普通录音以及 APRS 解码。</div>
-<h3>短波遥控</h3>
+<p>电台在运行小程序时，手机听不到声音；Sat 和 SW Radio 除外。</p>
+<h3>找录音</h3>
 <ul>
-<li>同步显示 IARU Region 1 标准的 S 级与 dBuV，自动记忆上次收听频率与参数（模式、BFO、带宽、步进、AGC/衰减、音量与静音），提供 SSB 飞梭微调（&plusmn;10 / &plusmn;25 / &plusmn;50 / &plusmn;100 Hz）与「静音机身功放」开关。</li>
-<li>短波录音按频率与模式自动分段命名（含 LSB 标签）。离开页面或断线重连后会自动可靠退出短波模式。</li>
+<li>顶部的搜索框可以输入频率（<code>145.800</code>）、调制、卫星、标签、备注或日期。</li>
+<li><strong>星标</strong>、<strong>有图</strong>、<strong>卫星</strong>缩小范围；漏斗按钮选时间段，或按强弱、长短排序。</li>
+<li>录音右边的菜单：加星标、<strong>标签和备注</strong>、分享、从录音解 SSTV。标签、备注和地点只存在这台手机上。</li>
 </ul>
+<h3>短波遥控</h3>
+<ol>
+<li>电台要装 <strong>SW Radio</strong> 小程序，接上短波天线。打开这一页就启动，离开就结束。</li>
+<li>选 AM、LSB、USB 或 FM，再输入频率或选波段。单边带用 BFO 微调。</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>波段扫描</strong>：选波段，点<strong>扫描</strong>，再点柱状图上的峰，就调过去。</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>台名</strong>来自 EiBi 时刻表，下载一次后离线也能查。</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>单边带频偏</strong>：调到一个频率准确的台，用 BFO 对准音调，点<strong>存为本波段频偏</strong>。每 3 MHz 存一个。</li>
+<li><strong>保存当前</strong>收藏一个台，电台里也存一份。</li>
+</ol>
 <h2>4. 卫星页</h2>
 <ul>
-<li>列表显示你所在位置接下来能看到的在轨业余卫星过境。点一次过境看天空图：轨迹、升起和落下的时间、仰角和多普勒。</li>
-<li>摄像头按钮切换到 AR 视角，在摄像头画面上标出卫星位置，方便对准天线。</li>
-<li>过境质量会扣掉周围山的遮挡；点<strong>选址</strong>可以算上楼的遮挡，或在地图上换个地方试。</li>
-<li>过境时 app 持续给电台修正多普勒。打开<strong>过境时自动接收和录音</strong>，app 会打开静噪、整段自动录音（app 可以在后台，不要划掉）；打开<strong>过境时自动接收 SSTV</strong> 还会同时解图。</li>
+<li>列出你所在位置接下来的过境。点一次看天空图、时间和仰角；相机按钮把卫星画在摄像头画面上。</li>
+<li><strong>过境质量</strong>会算上周围的山；<strong>选址</strong>再算上建筑，也可以换个地方试。</li>
+<li><strong>过境时自动接收和录音</strong>：过境前打开，App 留在后台，不要划掉。电台会打开 Sat、跟踪多普勒，手机录音并解 SSTV。</li>
+<li>近期没人听到的卫星不列出，可以在卫星设置里选择显示。</li>
 </ul>
+<h3>不带手机：带走的过境 <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h3>
+<ol>
+<li>给电台装上 <strong>Sat</strong> 和 <strong>SSTV</strong>（见第 7 节）。要收图，再到 <strong>SSTV 图片</strong> 建一个接收位。</li>
+<li><strong>卫星 → 带走的过境</strong>：勾选最多 8 次，点<strong>上传到电台</strong>。电台要停在主界面。</li>
+<li>让电台对好时间：打开菜单 <code>GNSS</code>，到室外定位一次。</li>
+<li><strong>收听或通话：</strong>过境前几分钟在电台上打开 <strong>Sat</strong>。它自动选正在进行或下一次过境，开始前 30 秒开静噪，并跟踪多普勒。FM 卫星按 PTT 讲话。左右键换一次，MENU 确认。</li>
+<li><strong>收图片：</strong>过境前一小时内在电台上打开 <strong>SSTV</strong>。标着 SSTV 的过境自动跟踪；其他的按 5 打开列表，选好按 MENU。保持打开，图片会存在电台里。</li>
+<li>回来后：<strong>设置 → 电台存储 → SSTV 图片 → 取回</strong>。</li>
+</ol>
+<div class="note">没有手机时，这两个小程序不会自己打开，也不会录音。过境按上传时你所在的位置计算，走远了或过了一周左右要重新上传。全部按键和屏幕提示见<a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/#k10-apps">电台手册 8.2 节</a>。</div>
 <h2>5. 地图页（APRS）</h2>
 <ul>
-<li>APRS-IS 和电台收到的台站显示在同一张地图上，有轨迹和时间筛选。</li>
-<li>监听和消息列表显示电台解出的 APRS 帧。</li>
-<li>地图详情同步显示航向、速度、海拔及气象信息。</li>
-<li>可选 RX iGate：把电台收到的帧保留原始信息字节转发到 APRS-IS（需要在设置里填呼号，Passcode 自动计算）。</li>
-<li>app 不发射 APRS，发射由电台完成。</li>
+<li>APRS-IS 和电台收到的台站显示在同一张地图上，有轨迹、航向、速度和气象。右侧选时间范围和底图。</li>
+<li><strong>消息</strong>和监听列表显示电台解出的帧。</li>
+<li>可选 <strong>RX iGate</strong>：把电台收到的转发到 APRS-IS，要先在设置里填呼号。</li>
+<li>轨迹可以导出 GPX 或 KML。看过的地图会留在手机里。</li>
 </ul>
+<h3>经电台发射 <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h3>
+<ol>
+<li>电台上：菜单 <code>MyCall</code> 填呼号，装好 <strong>APRS</strong> 小程序，主信道调到 APRS 频率、FM。再打开菜单 <code>AprsPh</code>，这一项 App 里改不了。</li>
+<li>SSID、路径、图标和说明：<strong>设置 → 电台存储 → 台站资料</strong>。</li>
+<li>地图上点<strong>发信标</strong>发出位置；<strong>消息</strong>里发文字；长按地图上一点发对象。</li>
+<li>状态从“等信道空闲…”变成“APRS 已发射”；消息收到回执后显示“对方已收到”。</li>
+</ol>
+<div class="note">电台会真的发射。只在有执照、允许的频率上使用。</div>
 <h2>6. 频道页</h2>
 <ul>
-<li>从电台读频道、编辑、写回电台。</li>
-<li>导入导出 <code>.csv</code> 或 <code>.bin</code> 文件；导出的文件在「文件」App 的<strong>我的 iPhone → K10 BLE Plus</strong>。</li>
+<li>从电台<strong>读取</strong>信道，改好再<strong>写入</strong>。</li>
+<li>可导入、导出 <code>.csv</code> 或 <code>.bin</code>；文件在「文件」App 的<strong>我的 iPhone → K10 BLE Plus</strong>。</li>
 </ul>
-<h2>7. 设置页</h2>
+<h2>7. 电台存储 <span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span></h2>
+<p><strong>设置 → 电台存储（固件 2.0）</strong>。写入时手机靠近电台，不要切到别的 App。</p>
 <ul>
-<li>连上电台时读取全部电台设置。修改后点<strong>写入电台</strong>，不用重启就生效。</li>
-<li><strong>出厂校准数据</strong>：备份、导出、恢复。</li>
-<li><strong>诊断 → 导出日志</strong>：反馈问题时附上这个日志。</li>
-<li>可以在这里切换 app 语言：English、简体中文、繁體中文、日本語、Français、Español、Deutsch。</li>
+<li><strong>小程序：</strong>先读取列表，再安装、更新或删除。更新会保留小程序的设置。建议先装 APRS、APRS Log、SW Radio、Sat、SSTV、NAV、RF Log。</li>
+<li><strong>SSTV 图片：</strong>建接收位和发射位（每个 128 KB），取回电台收到的图，写入要发的图。</li>
+<li><strong>台站资料：</strong>呼号、SSID、路径、图标、备用位置和说明，以及 CW Mem 的短句。</li>
+<li><strong>收发日志：</strong>先打开<strong>记录收发日志</strong>（设置 → 固件 2.0，再点写入电台）。<strong>活跃频率</strong>显示最忙的频率和时段。</li>
+<li><strong>轨迹和航点：</strong>由电台的 NAV 小程序记录，不用带手机。取回后在地图上看，导出 GPX 或 KML；航点也可以在这里添加、修改。</li>
+<li><strong>固件槽：</strong>在槽 1–4 存其他固件并切换。槽 1–4 各有自己的信道和设置。</li>
 </ul>
-<p>有问题请看<a href="support.html" data-keep-lang>技术支持</a>。</p>
+<h2>8. 设置页</h2>
+<ul>
+<li>连上电台会读取它的设置。改好点<strong>写入电台</strong>，马上生效。</li>
+<li><span style="font-size:12px;border:1px solid currentColor;border-radius:6px;padding:0 5px;opacity:.75">2.0</span> <strong>固件 2.0</strong>：自动回执 APRS、定时信标、收发日志、轨迹。前两项会让电台自己发射。</li>
+<li><strong>出厂校准数据：</strong>备份、导出、恢复。只能恢复同一台电台的备份。</li>
+<li><strong>诊断 → 导出日志：</strong>反馈问题时附上。</li>
+<li>语言：English、简体中文、繁體中文、日本語、Français、Español、Deutsch。</li>
+</ul>
+<h2>9. 不正常时</h2>
+<ul>
+<li><strong>搜不到电台：</strong>菜单 BLE 开了吗？有没有连着别的手机？电台是不是在小程序里？按 EXIT 回到主界面。</li>
+<li><strong>手机没声音：</strong>电台正在运行小程序；或者把接收音频关掉再开。</li>
+<li><strong>短波打不开：</strong>电台没装 SW Radio，或版本太旧，更新它。</li>
+<li><strong>提示“电台没有允许手机发射”：</strong>在电台上打开菜单 AprsPh。</li>
+<li><strong>收发日志是空的：</strong>之前没打开记录，从打开时才开始记。</li>
+<li><strong>电台显示 UPDATE APP：</strong>小程序和固件不配套，在“小程序”里更新。</li>
+</ul>
+<p>电台小程序本身的用法和按键，见<a href="https://f0c.github.io/uv-k10-pro-firmware-custom/docs/#k10-apps">电台手册</a>。其他问题见<a href="support.html?lang=zh-Hans">技术支持</a>。</p>
+
       </article>
       <div class="footer">
         <span>&copy; 2026 BLE Asst Plus for UV-K10 Pro</span>
